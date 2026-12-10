@@ -42,7 +42,7 @@ const Bubble: React.FC<{text: string; pop: number; think?: boolean}> = ({text, p
 	const tex = useMemo(() => makeLabel({title: text, w, h, color: '#1b2040', weight: 600, maxFs: 46}), [text]);
 	const geo = useMemo(() => cardGeo(w, h, 0.08), [w, h]);
 	return (
-		<group position={[0, 2.95 + (1 - pop) * -0.3, 0.4]} scale={pop}>
+		<group position={[0, 2.78 + (1 - pop) * -0.3, 0.4]} scale={pop}>
 			<mesh geometry={geo}><meshStandardMaterial color={think ? '#dfe5ff' : '#ffffff'} roughness={0.7} /></mesh>
 			<mesh position={[0, 0, 0.07]}><planeGeometry args={[w, h]} /><meshBasicMaterial map={tex} transparent depthWrite={false} /></mesh>
 			{think ? [0, 1].map((i) => <M key={i} g="sphere" a={[0.09 - i * 0.03]} p={[-0.25 - i * 0.12, -h / 2 - 0.16 - i * 0.16, 0]} c="#dfe5ff" />)
