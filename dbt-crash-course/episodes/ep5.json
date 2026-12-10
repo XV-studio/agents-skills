@@ -1,0 +1,219 @@
+{
+  "id": "ep5",
+  "number": 5,
+  "title": "Emotion Regulation",
+  "segments": [
+    {
+      "scene": "title",
+      "props": { "kicker": "DBT Crash Course · Episode 5 of 7", "title": "Emotion Regulation", "subtitle": "Understand your emotions, and learn to change them" },
+      "text": "Episode five: emotion regulation. In the last episode we learned to survive the storm. Now we learn about the weather itself: what emotions are, why we have them, and how to change the ones that are not helping."
+    },
+    {
+      "scene": "list",
+      "heading": "The goals of emotion regulation",
+      "props": {
+        "layout": "column", "color": "#1f9d8f",
+        "items": [
+          { "t": "Understand and name your emotions", "at": "understand and name" },
+          { "t": "Have fewer unwanted emotions", "at": "fewer unwanted" },
+          { "t": "Be less vulnerable to emotion mind", "at": "less vulnerable" },
+          { "t": "Suffer less when painful emotions come", "at": "suffer less" }
+        ]
+      },
+      "text": "Let us be clear about what this module is not. The goal is not to get rid of emotions, and it is not to be calm all the time. Emotions are not the enemy. The goals are these. To understand and name what you feel. To have fewer unwanted emotions, by stopping them before they start or changing them once they have. To be less vulnerable to emotion mind in the first place. And to suffer less when painful emotions do come, as they do for everyone."
+    },
+    {
+      "scene": "list",
+      "heading": "What emotions are for",
+      "props": {
+        "layout": "row",
+        "items": [
+          { "t": "They motivate action", "s": "fear makes you run before you think", "at": "motivate" },
+          { "t": "They communicate to others", "s": "face, voice and posture send messages", "at": "communicate to other people" },
+          { "t": "They communicate to you", "s": "a signal to check, not a fact", "at": "communicate to ourselves" }
+        ]
+      },
+      "text": "Why do we have emotions at all? They do three jobs. First, they motivate and organize action. Fear makes you jump out of the way of a car before you have had time to think. Each emotion comes with a built-in action urge. Second, emotions communicate to other people. Your face, your voice, and your posture send messages faster than words, whether you want them to or not. Third, emotions communicate to ourselves. A gut feeling can be a useful signal that something needs attention. But treat it as a signal to check, not as a fact. Feeling unloved is not proof that you are unloved."
+    },
+    {
+      "scene": "path",
+      "heading": "Anatomy of an emotion",
+      "props": {
+        "items": [
+          { "t": "Event", "s": "outside or inside you", "at": "an event" },
+          { "t": "Interpretation", "s": "what you tell yourself it means", "at": "interpretation" },
+          { "t": "Body and urge", "s": "heart, muscles, an action urge", "at": "your body" },
+          { "t": "Action", "s": "what you say and do", "at": "what you say and do" },
+          { "t": "After-effects", "s": "can start the next emotion", "at": "after-effects" }
+        ]
+      },
+      "text": "An emotion feels like one sudden thing, but it is actually a chain of parts. First there is an event, outside you or inside you, such as a memory. Then comes your interpretation, what you tell yourself the event means. Then your body responds. Your heart rate, your muscles, and your face change, and an action urge appears. Then comes the action, what you say and do. And finally the after-effects, on your memory, your thinking, and your body, which can become the event that starts the next emotion. Why does this matter? Because every part of the chain is a place where you can step in. Change the interpretation, the body, or the action, and the whole emotion changes."
+    },
+    {
+      "scene": "list",
+      "heading": "Name it: each emotion has an urge",
+      "props": {
+        "layout": "grid",
+        "items": [
+          { "t": "Fear", "s": "urge: run, avoid", "at": "Fear" },
+          { "t": "Anger", "s": "urge: attack", "at": "Anger" },
+          { "t": "Sadness", "s": "urge: withdraw, be still", "at": "Sadness" },
+          { "t": "Shame", "s": "urge: hide", "at": "Shame" },
+          { "t": "Guilt", "s": "urge: repair, apologize", "at": "Guilt" },
+          { "t": "Love and joy", "s": "urge: come closer, do more", "at": "Love and joy" }
+        ]
+      },
+      "text": "The first skill is simply to name the emotion, as precisely as you can. Not just, I feel bad. Each emotion has its own signature urge. Fear says run, or avoid. Anger says attack. Sadness says withdraw and be still. Shame says hide. Guilt says repair it, apologize. Love and joy say come closer, and do more of this. If you cannot tell what you feel, work backwards from the urge and from your body. Also watch for secondary emotions: feelings about feelings. You feel angry, and then ashamed of being angry. Often the loud emotion on top is covering a quieter one underneath, and it is the one underneath that needs attention."
+    },
+    {
+      "scene": "dialogue",
+      "heading": "Myths about emotions",
+      "props": {
+        "a": { "color": "#8a8fa3", "name": "Myth", "mood": "sad" }, "b": { "color": "#1f9d8f", "name": "Challenge", "mood": "calm" },
+        "items": [
+          { "who": "a", "t": "If I feel it, it must be true.", "at": "if I feel it" },
+          { "who": "b", "t": "Feelings are real. They are not always accurate.", "at": "not always accurate" },
+          { "who": "a", "t": "Showing emotion is weakness.", "at": "is weakness" },
+          { "who": "b", "t": "Expressing emotion is how humans connect.", "at": "how humans connect" }
+        ]
+      },
+      "text": "Many of us carry myths about emotions that we absorbed as children. For example: if I feel it, it must be true. The challenge: feelings are real, but they are not always accurate. Or: showing emotion is weakness. The challenge: expressing emotion is how humans connect. Other common myths are: there is a right way to feel in every situation. Painful emotions are bad and destructive. And, my emotions are who I am. Pick the one you recognize in yourself, and write your own challenge to it. A myth that goes unquestioned works like a rule."
+    },
+    {
+      "scene": "path",
+      "heading": "Check the facts",
+      "props": {
+        "items": [
+          { "t": "1. Which emotion?", "s": "and how strong, 0–10", "at": "which emotion" },
+          { "t": "2. What happened?", "s": "facts only", "at": "what actually happened" },
+          { "t": "3. My interpretation?", "s": "what else could it mean?", "at": "interpretations" },
+          { "t": "4. The worst case?", "s": "how likely? could I cope?", "at": "worst" },
+          { "t": "5. Does it fit?", "s": "the emotion and its intensity", "at": "fit the facts" }
+        ]
+      },
+      "text": "The most powerful way to change an emotion is called check the facts. Emotions respond to our interpretations of events, not to the events themselves. So we examine the interpretation. Step one: ask which emotion you want to change, and how strong it is. Step two: describe what actually happened, using only facts a camera could record. Step three: notice your interpretations and assumptions. Then come up with as many other possible meanings as you can. Step four: if you are expecting a catastrophe, name the worst that could happen, how likely it really is, and how you would cope if it did. Step five: ask whether your emotion, and its intensity, fit the facts."
+    },
+    {
+      "scene": "dialogue",
+      "heading": "Check the facts: an example",
+      "props": {
+        "a": { "color": "#e2574f", "name": "Emotion mind", "mood": "storm" }, "b": { "color": "#1f9d8f", "name": "Checking", "mood": "calm" },
+        "items": [
+          { "who": "a", "t": "She cancelled. She’s done with me. Fear: 8.", "at": "she is done with me" },
+          { "who": "b", "t": "Fact: she wrote “can’t make it tonight, sorry”.", "at": "cannot make it tonight" },
+          { "who": "b", "t": "Other meanings: tired, working late, unwell.", "at": "tired" },
+          { "who": "b", "t": "Worst case: she’s upset. I could ask, and cope. Fear: 3.", "at": "upset with me" }
+        ]
+      },
+      "text": "Here is how it sounds. A friend cancels dinner. Emotion mind says: she is done with me. Fear jumps to eight. Now the check. The fact is that she wrote, cannot make it tonight, sorry. That is all. Other possible meanings: she is tired, she is working late, she is unwell. She has cancelled once in the last six months. And the worst case: she really is upset with me. If so, I could ask her directly, and I would cope. After checking, the fear drops from eight to three. Notice that nothing was argued away, and nobody said calm down. We only separated what happened from the story about it."
+    },
+    {
+      "scene": "balance",
+      "heading": "After checking: which skill?",
+      "props": { "left": "The emotion fits the facts", "leftSub": "→ problem solving", "right": "It doesn’t fit, or acting on it won’t help", "rightSub": "→ opposite action", "center": "First, check the facts", "leftAt": "does fit the facts", "rightAt": "does not fit", "centerAt": "always start" },
+      "text": "Checking the facts leads to a fork. If the emotion does fit the facts, and the situation is a real problem, then use problem solving: change the situation. If the emotion does not fit the facts, or it fits but acting on it would not be effective, then use opposite action: change the emotion. For example, fear fits the facts when there is real danger. Anger fits when an important goal is blocked or someone is being harmed. Guilt fits when you have acted against your own values. So always start by checking, and then choose the skill."
+    },
+    {
+      "scene": "list",
+      "heading": "Opposite action",
+      "props": {
+        "layout": "grid",
+        "items": [
+          { "t": "Fear → approach", "s": "do what you’re afraid of, again and again", "at": "approach" },
+          { "t": "Anger → gently step away", "s": "be a little kind · see their side", "at": "gently avoid" },
+          { "t": "Sadness → get active", "s": "move, do things, see people", "at": "get active" },
+          { "t": "Shame → stop hiding", "s": "tell someone who will accept you", "at": "stop hiding" },
+          { "t": "Unfounded guilt → do it again", "s": "don’t apologize", "at": "do not apologize" },
+          { "t": "All the way", "s": "face, voice, posture, thoughts", "at": "all the way" }
+        ]
+      },
+      "text": "Opposite action rests on the fact that every emotion has an action urge, and that acting on the urge keeps the emotion alive. If you act opposite to the urge, the emotion changes. When fear does not fit the facts, approach. Do the thing you are afraid of, again and again. When anger is not helping, gently avoid the person rather than attacking. Do something a little bit kind, and try to see the situation from their side. With sadness, get active. Move, do things, see people, when everything in you says stay in bed. With shame that does not fit, stop hiding. Tell someone who will accept you. With guilt that is not justified, do not apologize, and do the thing again. And it only works if you do it all the way: with your face, your voice, your posture, and your thoughts. Half-hearted opposite action is just suppression."
+    },
+    {
+      "scene": "path",
+      "heading": "Problem solving",
+      "props": {
+        "items": [
+          { "t": "Describe the problem", "at": "describe the problem" },
+          { "t": "Set a realistic goal", "at": "goal" },
+          { "t": "Brainstorm", "s": "many ideas, no judging", "at": "brainstorm" },
+          { "t": "Choose and act", "s": "pros and cons, then one step", "at": "choose one" },
+          { "t": "Review", "s": "worked? if not, try the next", "at": "review" }
+        ]
+      },
+      "text": "When the emotion fits the facts, the situation itself has to change. Problem solving has clear steps. Describe the problem in facts, and check them. Set a goal that is realistic and specific: what would have to happen for you to feel okay? Then brainstorm. Write down as many solutions as you can, including silly ones, without judging them. Compare the pros and cons of the best two or three, choose one, and take the first step. Afterwards, review. Did it work? If not, go back to your list and try the next one. This sounds obvious. But in emotion mind, people skip straight from problem to panic. Writing the steps down brings reasonable mind back to the table."
+    },
+    {
+      "scene": "acronym",
+      "heading": "ABC: build a life that resists emotion mind",
+      "props": {
+        "word": "ABC",
+        "items": [
+          { "t": "Accumulate positive emotions", "s": "one pleasant thing a day · steps toward your values", "at": "A is accumulate" },
+          { "t": "Build mastery", "s": "one thing a day that is hard, but possible", "at": "B is build mastery" },
+          { "t": "Cope ahead", "s": "rehearse the hard situation, and your skills, in advance", "at": "C is cope ahead" }
+        ]
+      },
+      "text": "The next skills are about prevention. They make you less vulnerable to emotion mind, and they are remembered as A B C please. A is accumulate positive emotions. In the short term, do at least one pleasant thing every day, on purpose, and pay attention while you do it. In the long term, decide what you value, such as family, learning, or helping others, and take one small step toward it each week. B is build mastery. Every day, do one thing that is hard, but possible, so that you end the day feeling a little more capable. C is cope ahead. Take a situation you are dreading. Imagine it vividly. Then rehearse, in your mind, exactly which skills you will use and what you will say, including if things go badly. Athletes do this before every competition."
+    },
+    {
+      "scene": "list",
+      "heading": "PLEASE: look after the body",
+      "props": {
+        "layout": "column",
+        "items": [
+          { "t": "PL · treat PhysicaL illness", "s": "see a doctor, take medication as prescribed", "at": "physical illness" },
+          { "t": "E · balanced Eating", "s": "regular meals, not too much, not too little", "at": "balanced eating" },
+          { "t": "A · Avoid mood-altering substances", "s": "alcohol and drugs lower the threshold", "at": "avoid mood-altering" },
+          { "t": "S · balanced Sleep", "s": "7 to 9 hours, a regular schedule", "at": "balanced sleep" },
+          { "t": "E · Exercise", "s": "some movement every day", "at": "exercise" }
+        ]
+      },
+      "text": "And please is about the body, because a tired, hungry, or sick body is a short road to emotion mind. Treat physical illness. See a doctor when you need to, and take medication as prescribed. Keep to balanced eating, with regular meals, not too much and not too little. Avoid mood-altering substances. Alcohol and drugs lower the threshold for every problem behavior. Protect balanced sleep, seven to nine hours on a regular schedule. And get some exercise every day, even a twenty-minute walk. None of this is exciting. But look at your last few crises, and count how many started on a day with too little sleep or food."
+    },
+    {
+      "scene": "curve",
+      "heading": "Mindfulness of the current emotion",
+      "props": {
+        "yLabel": "Intensity", "xLabel": "Time",
+        "lines": [
+          { "label": "Fought or fed: it stays", "color": "#e2574f", "peak": 0.9, "rise": 0.15, "decay": 1.6, "at": "fight an emotion" },
+          { "label": "Observed: it passes", "color": "#1f9d8f", "peak": 0.75, "rise": 0.15, "decay": 0.2, "at": "simply observe" }
+        ]
+      },
+      "text": "Sometimes an emotion cannot be changed, and does not need to be. Then the skill is to let it be. When you fight an emotion, suppress it, or feed it with more thoughts, it stays and grows. When you simply observe it, it behaves like a wave and passes. So step back and notice the feeling. Where is it in your body? Describe it: tightness in the throat, heat in the face. Remind yourself: I am not my emotion, and I do not have to act on it. Do not try to make it smaller or bigger. Remember the times you have felt differently. Suppressed emotions come back stronger. Emotions that are allowed come and go."
+    },
+    {
+      "scene": "list",
+      "heading": "When the emotion is too high for skills",
+      "props": {
+        "layout": "column", "color": "#e08a2e",
+        "items": [
+          { "t": "Know your breaking point", "s": "above about 7 out of 10, thinking skills fail", "at": "breaking point" },
+          { "t": "Body first: TIPP", "s": "cold water, exercise, paced breathing", "at": "body first" },
+          { "t": "Then come back to these skills", "at": "come back" }
+        ]
+      },
+      "text": "One caution. Checking the facts and problem solving need a working mind. Everyone has a breaking point, often around seven out of ten, above which thinking skills simply do not work. Learn to recognize yours. Above that line, go to the body first. Use the tip skills from the last episode: cold water, intense exercise, paced breathing. When the intensity has dropped, come back to emotion regulation. Using the right skill at the wrong intensity is the most common reason people say that skills do not work for them."
+    },
+    {
+      "scene": "people",
+      "heading": "Emotion regulation for families",
+      "props": {
+        "cast": [ { "color": "#e08a2e", "mood": "calm" }, { "color": "#1f9d8f", "mood": "sad" } ],
+        "items": [
+          { "t": "Never say “calm down”", "at": "calm down" },
+          { "t": "Name the feeling first", "at": "name the feeling" },
+          { "t": "Notice skill use, out loud", "at": "notice" },
+          { "t": "Do your own PLEASE", "at": "your own" }
+        ]
+      },
+      "text": "For families, a few things follow from all this. Telling someone to calm down has never calmed anyone. It says their emotion is wrong, and it adds shame to what they already feel. Instead, name the feeling first: you look really hurt. Feeling understood is what lowers the intensity. When you see your loved one use a skill, even clumsily, notice it and say so. Behavior that gets noticed gets repeated. And look after your own sleep, food, and rest. You cannot be a steady presence for anyone when you are running on empty yourself."
+    },
+    {
+      "scene": "title",
+      "props": { "kicker": "Next · Episode 6", "title": "Interpersonal Effectiveness", "subtitle": "Ask for what you need, say no, and keep your relationships and self-respect" },
+      "text": "That is emotion regulation. Name the emotion. Check the facts. Then use opposite action or problem solving. And keep building a life that protects you, with A B C please. Next, we take these skills into the hardest arena of all: other people."
+    }
+  ]
+}

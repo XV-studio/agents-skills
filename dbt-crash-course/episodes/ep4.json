@@ -1,0 +1,245 @@
+{
+  "id": "ep4",
+  "number": 4,
+  "title": "Distress Tolerance",
+  "segments": [
+    {
+      "scene": "title",
+      "props": { "kicker": "DBT Crash Course · Episode 4 of 7", "title": "Distress Tolerance", "subtitle": "How to survive a crisis without making it worse" },
+      "text": "Episode four: distress tolerance. These are the skills for the worst moments, when the pain is at ten out of ten and every urge is screaming at you to do something, now."
+    },
+    {
+      "scene": "list",
+      "heading": "Two kinds of distress tolerance",
+      "props": {
+        "layout": "grid2",
+        "items": [
+          { "t": "Crisis survival skills", "s": "get through the next minutes and hours", "at": "crisis survival" },
+          { "t": "Reality acceptance skills", "s": "stop fighting what cannot be changed", "at": "reality acceptance" },
+          { "t": "The goal: don’t make it worse", "s": "not to feel good", "at": "not making it worse" },
+          { "t": "Use when: intense pain, no quick fix, strong urge", "at": "three conditions" }
+        ]
+      },
+      "text": "Distress tolerance comes in two parts. Crisis survival skills get you through the next minutes and hours. Reality acceptance skills are for the longer pain of a life that is not what you wanted. Be clear about the goal. Crisis skills are not meant to make you feel good, or to solve the problem. The goal is getting through the moment and not making it worse. No self-harm, no drinking, no message you cannot take back. Use them under three conditions: the pain is intense, the problem cannot be solved right now, and you have a strong urge to act. They are a fire extinguisher, not a way of life. For everyday emotions, you will use the skills of the next episode."
+    },
+    {
+      "scene": "curve",
+      "heading": "Urges are waves",
+      "props": {
+        "yLabel": "Strength of the urge", "xLabel": "Time",
+        "lines": [
+          { "label": "Urge, if you don’t act", "color": "#e08a2e", "peak": 0.92, "rise": 0.2, "decay": 0.16, "at": "rises" }
+        ]
+      },
+      "text": "Here is the fact that makes all of this possible. An urge is a wave. It rises, it peaks, and if you do not act on it, it falls. Most intense urges pass their peak within twenty to thirty minutes. In the moment, your mind tells you the feeling will climb forever unless you do something. That is false. You do not have to make the urge go away. You only have to stay on the surfboard until the wave passes. Every skill in this episode is a way of buying those minutes."
+    },
+    {
+      "scene": "acronym",
+      "heading": "STOP",
+      "props": {
+        "word": "STOP",
+        "items": [
+          { "t": "Stop", "s": "freeze · don’t move a muscle", "at": "S is for stop" },
+          { "t": "Take a step back", "s": "breathe · leave the room if needed", "at": "T: take a step back" },
+          { "t": "Observe", "s": "what is happening inside and outside?", "at": "O: observe" },
+          { "t": "Proceed mindfully", "s": "ask Wise Mind: what makes this better?", "at": "P: proceed mindfully" }
+        ]
+      },
+      "text": "The first skill is called stop, and it takes about ten seconds. S is for stop. Freeze. Do not move a muscle. Do not speak, do not type, do not act. Your emotion wants you to act instantly, and stopping is how you take back control. T: take a step back. Take a deep breath. Physically step away, or leave the room if you need to. O: observe. What is happening outside you? What are you feeling and thinking? What are other people actually saying or doing? P: proceed mindfully. Ask wise mind: what do I want from this situation? Which action will make it better, and which will make it worse? Then choose. Stop is the doorway to every other skill."
+    },
+    {
+      "scene": "list",
+      "heading": "Pros and cons",
+      "props": {
+        "layout": "grid2",
+        "items": [
+          { "t": "Acting on the urge: pros", "s": "fast relief · feeling of control", "at": "advantages of acting" },
+          { "t": "Acting on the urge: cons", "s": "shame · scars · hurt trust · back to zero", "at": "disadvantages of acting" },
+          { "t": "Resisting the urge: pros", "s": "self-respect · trust · progress to my goals", "at": "advantages of resisting" },
+          { "t": "Resisting the urge: cons", "s": "pain lasts longer tonight", "at": "disadvantages of resisting" }
+        ]
+      },
+      "text": "The second skill is pros and cons, and it has a twist. You fill in four boxes, not two. The advantages of acting on the urge: fast relief, perhaps a feeling of control. The disadvantages of acting: shame, scars, broken trust, and starting again from zero. Then the advantages of resisting the urge: self-respect, the trust of people you love, and one more step toward the life you want. And the disadvantages of resisting: the pain lasts longer tonight. Look at which boxes are about the next ten minutes, and which are about the rest of your life. The key is to write this list when you are calm, for your own most dangerous urge, and carry it with you. In a crisis you will not be able to think. You will only be able to read."
+    },
+    {
+      "scene": "acronym",
+      "heading": "TIPP: change your body chemistry",
+      "props": {
+        "word": "TIPP",
+        "items": [
+          { "t": "Temperature", "s": "cold water on the face, 30 seconds", "at": "T is temperature" },
+          { "t": "Intense exercise", "s": "run, jump, climb stairs: 10–20 minutes", "at": "I is intense exercise" },
+          { "t": "Paced breathing", "s": "breathe out longer than you breathe in", "at": "first P is paced breathing" },
+          { "t": "Paired muscle relaxation", "s": "tense on the in-breath, release on the out-breath", "at": "second P is paired muscle relaxation" }
+        ]
+      },
+      "text": "When emotion is extreme, you cannot think your way out, because the thinking brain is offline. So start with the body. The tip skills change your body chemistry in minutes. T is temperature. Hold your breath and put your face in a bowl of cold water, or hold a cold pack over your eyes and cheeks, for thirty seconds. This triggers the dive reflex, which slows the heart quickly. If you have a heart condition, check with a doctor first. I is intense exercise. Run, do jumping jacks, climb stairs, for ten to twenty minutes, to burn off the energy the emotion has loaded into your body. The first P is paced breathing. Slow down, and breathe out longer than you breathe in. The second P is paired muscle relaxation. Tense a muscle group as you breathe in, then let it go completely as you breathe out, saying the word relax."
+    },
+    {
+      "scene": "breath",
+      "heading": "Practice: paced breathing",
+      "props": {
+        "items": [
+          { "t": "In for 4", "s": "through the nose, into the belly", "at": "Breathe in through your nose" },
+          { "t": "Out for 6", "s": "slowly, through the mouth", "at": "breathe out slowly" },
+          { "t": "About 6 breaths a minute", "at": "six breaths a minute" },
+          { "t": "Keep going for 2 to 5 minutes", "at": "two to five minutes" }
+        ]
+      },
+      "text": "Let us practice paced breathing together. Follow the sphere. Breathe in through your nose as it grows, for a count of four, letting your belly rise. And breathe out slowly through your mouth as it shrinks, for a count of six. Again. In, two, three, four. Out, two, three, four, five, six. The long out-breath switches on the calming branch of your nervous system. The target is about five or six breaths a minute. One more. In. And out. In a real crisis, keep going for two to five minutes. It is hard to stay panicked while breathing this slowly."
+    },
+    {
+      "scene": "acronym",
+      "heading": "Distract with ACCEPTS",
+      "props": {
+        "word": "ACCEPTS",
+        "items": [
+          { "t": "Activities", "s": "walk, clean, play a game, call a friend", "at": "A: activities" },
+          { "t": "Contributing", "s": "do something for someone else", "at": "C: contributing" },
+          { "t": "Comparisons", "s": "to times you coped, or felt worse", "at": "C: comparisons" },
+          { "t": "Emotions", "s": "create a different one: comedy, music", "at": "E: emotions" },
+          { "t": "Pushing away", "s": "put the problem on a shelf, for now", "at": "P: pushing away" },
+          { "t": "Thoughts", "s": "count, puzzles, song lyrics", "at": "T: thoughts" },
+          { "t": "Sensations", "s": "ice cube, sour candy, hot shower", "at": "S: sensations" }
+        ]
+      },
+      "text": "Once your body is calmer, you can distract yourself until the wave passes. The word accepts lists seven ways. A: activities. Do something that takes attention. Walk, clean, play a game, call a friend. C: contributing. Do something for someone else, which moves your attention off yourself. C: comparisons. Remember times you coped with this before, or felt worse and got through. E: emotions. Create a different emotion on purpose, with a comedy, or music that does not match your mood. P: pushing away. Imagine putting the problem in a box on a shelf, for now. You will come back to it. T: thoughts. Fill your mind with something neutral. Count backwards by sevens, do a puzzle, recite song lyrics. S: sensations. Hold an ice cube, taste something sour, take a hot or cold shower. Distraction is a short-term tool. Used all the time, it turns into avoidance."
+    },
+    {
+      "scene": "list",
+      "heading": "Self-soothe with the five senses",
+      "props": {
+        "layout": "row",
+        "items": [
+          { "t": "Vision", "s": "nature, photos, a candle", "at": "vision" },
+          { "t": "Hearing", "s": "calm music, rain, a kind voice", "at": "hearing" },
+          { "t": "Smell", "s": "soap, coffee, fresh air", "at": "smell" },
+          { "t": "Taste", "s": "tea, one piece of chocolate, slowly", "at": "taste" },
+          { "t": "Touch", "s": "a blanket, a pet, a warm bath", "at": "touch" }
+        ]
+      },
+      "text": "The next skill is self-soothing: being kind and gentle to yourself, through the five senses. With vision: look at nature, at photographs you love, at a candle flame. With hearing: calm music, the sound of rain, the voice of someone kind. With smell: a favorite soap, fresh coffee, the air after rain. With taste: a cup of tea, or one piece of chocolate, eaten slowly. With touch: a soft blanket, a pet, a warm bath. Many people with B P D were never soothed as children, and feel they do not deserve it. Do it anyway. This is not a reward. It is medicine, and you practice it the way you would take medicine."
+    },
+    {
+      "scene": "acronym",
+      "heading": "IMPROVE the moment",
+      "props": {
+        "word": "IMPROVE",
+        "items": [
+          { "t": "Imagery", "s": "picture a safe place in detail", "at": "I: imagery" },
+          { "t": "Meaning", "s": "what can this pain teach or serve?", "at": "M: meaning" },
+          { "t": "Prayer", "s": "or opening to something larger", "at": "P: prayer" },
+          { "t": "Relaxing actions", "s": "stretch, massage your neck, slow down", "at": "R: relaxing actions" },
+          { "t": "One thing in the moment", "s": "just this breath, just this step", "at": "O: one thing in the moment" },
+          { "t": "Vacation", "s": "a brief one: twenty minutes off", "at": "V: a brief vacation" },
+          { "t": "Encouragement", "s": "“I can stand this. It will pass.”", "at": "E: encouragement" }
+        ]
+      },
+      "text": "The last crisis skill is improve the moment. I: imagery. Picture a safe, peaceful place in as much detail as you can. M: meaning. Ask what this pain could teach you, or how getting through it serves something you value. P: prayer, to God if you believe, or simply opening yourself to something larger than this moment. R: relaxing actions. Stretch, massage your neck, slow everything down. O: one thing in the moment. Just this breath. Just this step. V: a brief vacation. Twenty minutes off from being an adult. A blanket, a magazine, the phone switched off. Then come back. E: encouragement. Talk to yourself as you would to a friend. I can stand this. It will pass. I have survived every bad day so far."
+    },
+    {
+      "scene": "list",
+      "heading": "Build your crisis kit",
+      "props": {
+        "layout": "column", "color": "#1f9d8f",
+        "items": [
+          { "t": "My top five skills, written on a card", "at": "top five" },
+          { "t": "A box: cold pack, sour candy, scents, photos", "at": "a box" },
+          { "t": "My pros and cons list", "at": "pros and cons list" },
+          { "t": "Phone numbers: therapist, a friend, a crisis line", "at": "phone numbers" },
+          { "t": "Build it when you are calm", "at": "while you are calm" }
+        ]
+      },
+      "text": "That is a lot of skills, and in a crisis you will remember none of them. So build a crisis kit today. Write your top five skills on a card, in the order you will try them. Fill a box with the things you need: a cold pack, sour candy, a scent you like, photos, a soft object. Add your pros and cons list. Add phone numbers: your therapist, a friend who knows the plan, and a crisis line. Build it now, while you are calm, and tell your family where it is. If the urge is to end your life and the skills are not working, that is not a failure. It is the signal to call for emergency help."
+    },
+    {
+      "scene": "list",
+      "heading": "Four answers to any problem",
+      "props": {
+        "layout": "grid2",
+        "items": [
+          { "t": "1. Solve the problem", "at": "solve the problem" },
+          { "t": "2. Change how you feel about it", "at": "change how you feel" },
+          { "t": "3. Accept it", "at": "accept it" },
+          { "t": "4. Stay miserable", "s": "or make it worse", "at": "stay miserable" }
+        ]
+      },
+      "text": "Now for the second half of distress tolerance. Some pain does not pass in thirty minutes. A childhood you did not deserve. A diagnosis. A relationship that ended. D B T says there are only four possible answers to any problem. You can solve the problem. You can change how you feel about it. You can accept it. Or you can stay miserable, and perhaps make it worse. When the first two are impossible, right now or forever, the only real choice is between three and four. That is where reality acceptance begins."
+    },
+    {
+      "scene": "list",
+      "heading": "Radical acceptance",
+      "props": {
+        "layout": "column",
+        "items": [
+          { "t": "Accepting completely: mind, heart and body", "at": "all the way" },
+          { "t": "Pain + non-acceptance = suffering", "at": "suffering" },
+          { "t": "It is NOT approval", "at": "not approval" },
+          { "t": "It is NOT giving up", "at": "not giving up" },
+          { "t": "It is NOT forgiveness", "s": "that is a separate choice", "at": "not the same as forgiveness" }
+        ]
+      },
+      "text": "Radical acceptance means accepting reality all the way, with your mind, your heart, and your body. You stop fighting the fact that this happened. Pain is part of every life. But pain plus refusing to accept it equals suffering. The thoughts, it should not be this way, why me, it is not fair, keep the wound open without changing anything. People resist this skill because they misunderstand it. Acceptance is not approval. You can accept that something happened and still say it was wrong. It is not giving up. In fact, you cannot change a reality you refuse to look at. And it is not the same as forgiveness. That is a separate choice. Acceptance simply says: this is what is, and it had causes. Now, what do I do?"
+    },
+    {
+      "scene": "path",
+      "heading": "How to practice radical acceptance",
+      "props": {
+        "items": [
+          { "t": "Notice the fight", "s": "“it shouldn’t be this way”", "at": "notice that you are fighting" },
+          { "t": "Say the facts", "s": "“this is what happened”", "at": "what happened" },
+          { "t": "See the causes", "s": "everything has a cause", "at": "causes" },
+          { "t": "Accept with the body", "s": "soft face, open hands", "at": "with your body" },
+          { "t": "Let grief come", "s": "sadness is part of accepting", "at": "sadness" }
+        ]
+      },
+      "text": "Radical acceptance is a practice, with steps. First, notice that you are fighting reality. The clue is the word should, and a feeling of bitterness. Second, remind yourself of the facts. This is what happened. It cannot be un-happened. Third, consider the causes. Given everything that came before, this is how it turned out, even if you do not like the causes. Fourth, practice accepting with your body. Relax your face and your shoulders. Open your hands. Fifth, allow the sadness and disappointment to come. Grief often shows up at exactly the moment you accept, and that is a sign it is working. Start with small things: the traffic, the rain, a delayed train. Then work up to the heavy ones."
+    },
+    {
+      "scene": "balance",
+      "heading": "Turning the mind",
+      "props": { "left": "Rejecting reality", "leftSub": "“No. It can’t be.”", "right": "Accepting reality", "rightSub": "“It is what it is.”", "center": "Choose again. And again.", "leftAt": "rejection", "rightAt": "acceptance", "centerAt": "turn back" },
+      "text": "Acceptance is not something you do once. Picture a fork in the road. One path is rejection: no, it cannot be. The other is acceptance: it is what it is. Turning the mind means choosing the accepting path, on purpose. And then, five minutes later, when you notice you have wandered back to bitterness, you turn back, without scolding yourself. You may have to turn your mind thirty times in an hour. That is not failing at acceptance. That is exactly how acceptance is done."
+    },
+    {
+      "scene": "balance",
+      "heading": "Willingness, not willfulness",
+      "props": { "left": "Willfulness", "leftSub": "refusing · giving up · insisting on my way", "right": "Willingness", "rightSub": "doing what is needed, wholeheartedly", "center": "“What am I afraid of?”", "leftAt": "Willfulness is", "rightAt": "Willingness is", "centerAt": "what am I afraid" },
+      "text": "Two attitudes decide whether you will use any skill at all. Willfulness is saying no to the moment. It is refusing to do what is needed, giving up, sitting on your hands, or insisting that things go your way. Willingness is the opposite. It is doing just what the situation calls for, wholeheartedly, without dragging your feet. Like a player who swings at the ball that is actually thrown, not the one they wanted. When you notice willfulness, do not fight it. Notice it, accept it, and turn your mind toward willingness. Then ask: what am I afraid of? There is usually a fear underneath."
+    },
+    {
+      "scene": "people",
+      "heading": "Half-smile and willing hands",
+      "props": {
+        "cast": [ { "color": "#1f9d8f", "mood": "warm" } ],
+        "items": [
+          { "t": "Relax the face", "at": "relax your face" },
+          { "t": "Lift the corners of the lips, slightly", "at": "corners of your lips" },
+          { "t": "Open the hands, palms up", "at": "palms up" },
+          { "t": "The body tells the brain: “I accept”", "at": "your body sends" }
+        ]
+      },
+      "text": "Your body can lead your mind into acceptance. Try this with me. For the half-smile, relax your face, from the forehead down to the jaw. Then let the corners of your lips turn up, just slightly, so slightly that nobody else would see it. For willing hands, unclench your fists. Turn your hands over and rest them on your thighs, palms up, fingers relaxed. It is very hard to stay furious with open hands and a soft face. Your body sends the brain a message: I am not fighting this. Use these two when you think about a person you are angry with, or a fact you cannot stand."
+    },
+    {
+      "scene": "list",
+      "heading": "For families: during a crisis",
+      "props": {
+        "layout": "column", "color": "#6474d6",
+        "items": [
+          { "t": "Don’t argue or problem-solve at the peak", "at": "not the time" },
+          { "t": "Stay calm and close", "s": "lower your own voice first", "at": "calm" },
+          { "t": "Coach one skill", "s": "“Would cold water help right now?”", "at": "cold water help" },
+          { "t": "Know the crisis plan", "at": "crisis plan" },
+          { "t": "Danger to life: call emergency services", "at": "emergency" }
+        ]
+      },
+      "text": "If you are a family member, here is your part. When your loved one is at the peak of the wave, it is not the time to argue, to reason, or to solve the underlying problem. Their thinking brain is offline. First regulate yourself. Slow your breathing and lower your voice, because calm is contagious, and so is panic. Then offer one skill, as a question, not an order. Would cold water help right now? Shall we walk around the block? Know where the crisis kit is, and know the crisis plan. And if there is a danger to life, do not handle it alone. Call emergency services or a crisis line. Afterwards, when everyone is calm, there will be time to talk."
+    },
+    {
+      "scene": "title",
+      "props": { "kicker": "Next · Episode 5", "title": "Emotion Regulation", "subtitle": "Understand your emotions, and learn to change them" },
+      "text": "You now have an emergency kit: stop, pros and cons, tip, accepts, self-soothing, improve, and the practice of radical acceptance. These skills keep you alive and keep things from getting worse. Next, we go upstream. How do you have fewer emergencies in the first place? Emotion regulation."
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "id": "ep1",
+  "number": 1,
+  "title": "Understanding BPD and DBT",
+  "segments": [
+    {
+      "scene": "title",
+      "props": { "kicker": "DBT Crash Course · Episode 1 of 7", "title": "Understanding BPD and DBT", "subtitle": "For people living with borderline personality disorder, and the people who love them" },
+      "text": "Welcome to the D B T crash course. This is episode one: understanding borderline personality disorder, and the therapy that was built to treat it."
+    },
+    {
+      "scene": "people",
+      "heading": "Who this course is for",
+      "props": {
+        "cast": [ { "color": "#2bb3a3", "mood": "calm" }, { "color": "#f2a65a", "mood": "calm" }, { "color": "#7c8ce0", "mood": "calm" } ],
+        "items": [ { "t": "For you", "at": "living with" }, { "t": "For your family", "at": "love someone" }, { "t": "Skills, step by step", "at": "step by step" } ]
+      },
+      "text": "This course is for two groups of people. If you are living with borderline personality disorder, it is for you. If you love someone who is, it is for you too. Across seven episodes we will learn the real skills of dialectical behavior therapy, step by step, with examples. One important note: this course is education, not treatment. It cannot replace a trained therapist. And if you or someone near you is in immediate danger, call your local emergency number or a crisis line right now."
+    },
+    {
+      "scene": "list",
+      "heading": "What is BPD?",
+      "props": {
+        "layout": "row",
+        "items": [
+          { "t": "Emotions", "s": "intense, fast, slow to settle", "at": "First, emotions" },
+          { "t": "Relationships", "s": "close, stormy, fear of loss", "at": "Second, relationships" },
+          { "t": "Sense of self", "s": "unstable, empty", "at": "Third, the sense of self" },
+          { "t": "Behavior", "s": "impulsive, self-harm", "at": "Fourth, behavior" },
+          { "t": "Thinking", "s": "black-and-white, dissociation", "at": "fifth, thinking" }
+        ]
+      },
+      "text": "Borderline personality disorder, or B P D, is a mental health condition. At its heart, it is a disorder of regulation. Marsha Linehan, who created D B T, describes five areas that go out of balance. First, emotions: they are intense, they arrive fast, and they are slow to settle. Second, relationships: they are deeply important, often stormy, and shadowed by a fear of being left. Third, the sense of self: who am I, what do I want, can feel unstable or empty. Fourth, behavior: impulsive actions, and sometimes self-harm, used to escape unbearable feelings. And fifth, thinking: under stress, thoughts can turn black and white, suspicious, or foggy and unreal."
+    },
+    {
+      "scene": "curve",
+      "heading": "The emotional thermostat",
+      "props": {
+        "yLabel": "Emotion intensity", "xLabel": "Time",
+        "lines": [
+          { "label": "Typical response", "color": "#7c8ce0", "peak": 0.38, "rise": 0.22, "decay": 0.12, "at": "For most people" },
+          { "label": "With BPD", "color": "#ef6f6c", "peak": 0.95, "rise": 0.08, "decay": 0.55, "at": "For a person with B P D" }
+        ]
+      },
+      "text": "Picture an emotion as a wave. Something upsetting happens. For most people, the feeling rises, reaches a moderate peak, and fades within minutes. For a person with B P D, three things are different. The feeling is triggered more easily. That is high sensitivity. It shoots up faster and higher. That is high reactivity. And it takes much longer to come back down. That is a slow return to baseline. Before one wave has settled, the next one often arrives. This is not drama, and it is not a choice. It is how the nervous system is working."
+    },
+    {
+      "scene": "list",
+      "heading": "The nine symptoms",
+      "props": {
+        "layout": "grid", "numbered": true,
+        "items": [
+          { "t": "Fear of abandonment", "at": "One: frantic" },
+          { "t": "Unstable relationships", "at": "Two: intense" },
+          { "t": "Unstable identity", "at": "Three: an unstable" },
+          { "t": "Risky impulsivity", "at": "Four: impulsive" },
+          { "t": "Self-harm, suicidal behavior", "at": "Five: repeated" },
+          { "t": "Rapid mood shifts", "at": "Six: moods" },
+          { "t": "Chronic emptiness", "at": "Seven: a chronic" },
+          { "t": "Intense anger", "at": "Eight: intense" },
+          { "t": "Paranoia or dissociation", "at": "nine: under stress" }
+        ]
+      },
+      "text": "Clinicians diagnose B P D using nine symptoms. A person needs at least five of them, lasting over time and across situations. One: frantic efforts to avoid being abandoned, whether the abandonment is real or imagined. Two: intense, unstable relationships that swing between idealizing someone and devaluing them. Three: an unstable sense of identity. Four: impulsive behavior that can be harmful, such as reckless spending, substance use, binge eating, or unsafe sex. Five: repeated self-harm, suicidal thoughts, or suicide attempts. Six: moods that shift sharply within hours. Seven: a chronic feeling of emptiness. Eight: intense anger that is hard to control. And nine: under stress, paranoid thoughts or dissociation, a feeling of being cut off from yourself or the world. Because any five of nine will do, two people with the same diagnosis can look very different."
+    },
+    {
+      "scene": "people",
+      "heading": "How it feels from the inside",
+      "props": {
+        "cast": [ { "color": "#2bb3a3", "mood": "storm" } ],
+        "items": [
+          { "t": "No emotional skin", "at": "emotional skin" },
+          { "t": "Shame", "at": "wave of shame" },
+          { "t": "Terror of being left", "at": "being left" },
+          { "t": "Emptiness", "at": "emptiness" },
+          { "t": "“Make it stop”", "at": "make the pain stop" }
+        ]
+      },
+      "text": "What is this like from the inside? Marsha Linehan offers an image. She compares people with B P D to people with severe burns over most of their body. They have no emotional skin, so even a light touch causes agony. A friend who replies late, a certain tone of voice, a cancelled plan: each can set off a wave of shame, or the terror of being left. In between the storms there can be a hollow emptiness. Self-harm and other impulsive acts are usually not manipulation. They are desperate attempts to make the pain stop. They work for a moment, and then make life worse. People with B P D are doing the best they can with the skills they have. They need more skills."
+    },
+    {
+      "scene": "venn",
+      "heading": "Why does it happen? The biosocial theory",
+      "props": { "left": "Biology", "leftSub": "a sensitive nervous system", "right": "Environment", "rightSub": "feelings dismissed or punished", "center": "Emotion dysregulation" },
+      "text": "Why does B P D develop? D B T answers with the biosocial theory. Two things meet. The first is biology: a person is born with a more sensitive emotional system. Twin studies suggest that genes explain roughly forty to fifty percent of the risk. The second is the environment, specifically what Linehan calls an invalidating environment. That is a setting where a child's inner experience is routinely dismissed, ignored, or punished. Neither factor alone is enough. It is the transaction between the two, over years, that produces emotion dysregulation. The sensitive child gets more upset, the environment pushes back harder, and each makes the other worse."
+    },
+    {
+      "scene": "brain",
+      "heading": "Inside the brain",
+      "props": {
+        "items": [
+          { "t": "Amygdala", "s": "the alarm: over-reactive", "region": "amygdala", "at": "the amygdala" },
+          { "t": "Prefrontal cortex", "s": "the brakes: less control under stress", "region": "pfc", "at": "prefrontal" }
+        ]
+      },
+      "text": "Brain imaging research fits this picture. In many people with B P D, the amygdala, the brain's alarm system, reacts more strongly to emotional signals. At the same time, areas of the prefrontal cortex, which normally act as the brakes, are less effective at calming that alarm when stress is high. A loud alarm and weak brakes. The hopeful part is that the brain can learn. Skills practiced again and again strengthen the brakes. That is exactly what D B T trains."
+    },
+    {
+      "scene": "dialogue",
+      "heading": "What invalidation sounds like",
+      "props": {
+        "a": { "color": "#2bb3a3", "name": "Child" }, "b": { "color": "#8a8fa3", "name": "Adult" },
+        "items": [
+          { "who": "a", "t": "I’m really scared.", "at": "I am really scared" },
+          { "who": "b", "t": "Stop overreacting.", "at": "Stop overreacting" },
+          { "who": "b", "t": "You have nothing to cry about.", "at": "nothing to cry about" },
+          { "who": "a", "t": "…Then something is wrong with me.", "at": "something is wrong with me" }
+        ]
+      },
+      "text": "What does invalidation sound like? A child says, I am really scared. And the answer is, Stop overreacting. Or, You have nothing to cry about. Said once, it does little harm. Repeated for years, the child learns three things. I cannot trust my own feelings. Something is wrong with me. And, only an extreme reaction gets a response. Invalidation ranges from well-meaning dismissal to neglect and abuse. Trauma is common in the histories of people with B P D, but not universal. And this is not about blaming families. Most parents were never taught how to raise an unusually sensitive child. Blame helps no one. Skills help everyone."
+    },
+    {
+      "scene": "path",
+      "heading": "When does it begin?",
+      "props": {
+        "items": [
+          { "t": "Childhood", "s": "emotional sensitivity", "at": "In childhood" },
+          { "t": "Teens", "s": "first clear signs", "at": "adolescence" },
+          { "t": "Early adulthood", "s": "usual diagnosis", "at": "early adulthood" },
+          { "t": "30s and 40s", "s": "symptoms often ease", "at": "thirties and forties" }
+        ]
+      },
+      "text": "When does it begin? In childhood there is often just a temperament: a very sensitive, intense child. The recognizable pattern usually appears in adolescence, with self-harm, stormy friendships, and extreme mood swings. Most people are diagnosed in early adulthood, though a diagnosis can be made in teenagers when symptoms persist for a year or more. Early help matters, because the teenage years are when the pattern is most changeable. The most intense symptoms tend to soften with age, and many people are much calmer by their thirties and forties."
+    },
+    {
+      "scene": "bars",
+      "heading": "How common is it?",
+      "props": {
+        "max": 22,
+        "items": [
+          { "t": "General population", "v": 1.6, "vLabel": "1–2 in 100", "at": "one to two" },
+          { "t": "Outpatient clinics", "v": 10, "vLabel": "about 10%", "at": "one in ten" },
+          { "t": "Psychiatric hospitals", "v": 20, "vLabel": "about 20%", "at": "one in five" }
+        ]
+      },
+      "text": "B P D is more common than most people think. In the general population, studies find it in roughly one to two people out of every hundred, and some estimates are higher. In outpatient mental health clinics it is about one in ten patients. In psychiatric hospitals, about one in five. It affects men and women. So if this is your family's story, you are far from alone."
+    },
+    {
+      "scene": "people",
+      "heading": "How loved ones feel",
+      "props": {
+        "cast": [ { "color": "#f2a65a", "mood": "sad" }, { "color": "#2bb3a3", "mood": "storm" }, { "color": "#7c8ce0", "mood": "sad" } ],
+        "items": [
+          { "t": "Walking on eggshells", "at": "eggshells" },
+          { "t": "Fear", "at": "fear" },
+          { "t": "Guilt", "at": "guilt" },
+          { "t": "Exhaustion", "at": "exhaustion" },
+          { "t": "Grief", "at": "grief" },
+          { "t": "Love", "at": "love" }
+        ]
+      },
+      "text": "Families and partners carry their own heavy load. Many describe walking on eggshells, never sure which word will start a crisis. There is fear, especially around self-harm and suicide. There is guilt: did I cause this? There is exhaustion from nights in emergency rooms, and anger that is hard to admit. There is grief for the easier life everyone hoped for. And underneath it all, there is love. Research on family programs shows that relatives of people with B P D have high levels of burden, depression and grief. Your feelings are valid too. Episode seven of this course is made especially for you."
+    },
+    {
+      "scene": "list",
+      "heading": "What if it is not treated?",
+      "props": {
+        "layout": "column", "color": "#ef6f6c",
+        "items": [
+          { "t": "Self-harm", "s": "most people with BPD, at some point", "at": "majority" },
+          { "t": "Suicide risk", "s": "up to 1 in 10 in older studies", "at": "one in ten" },
+          { "t": "Addiction, eating disorders, depression", "at": "Addiction" },
+          { "t": "Lost relationships, school, work", "at": "Relationships break" }
+        ]
+      },
+      "text": "What happens without treatment? We need to be honest here. The majority of people with B P D harm themselves at some point. Suicide attempts are common, and older long-term studies found that up to one in ten people with the disorder died by suicide. That is why every threat deserves to be taken seriously. Addiction, eating disorders, and depression often come along. Relationships break, education and careers are interrupted, and physical health suffers. Untreated B P D is one of the most painful conditions in psychiatry. But that is only half of the story."
+    },
+    {
+      "scene": "bars",
+      "heading": "Can it get better? Yes.",
+      "props": {
+        "max": 100, "color": "#2bb3a3",
+        "items": [
+          { "t": "Symptom remission, 2+ years", "v": 99, "vLabel": "99%", "at": "ninety-nine" },
+          { "t": "Remission lasting 8 years", "v": 78, "vLabel": "78%", "at": "seventy-eight" },
+          { "t": "Full recovery: work and relationships", "v": 60, "vLabel": "about 60%", "at": "sixty percent" }
+        ]
+      },
+      "text": "Can B P D get better? Yes. For decades it was wrongly called untreatable. Then researchers at McLean Hospital followed hundreds of patients for sixteen years. By the end, ninety-nine percent had experienced a remission of symptoms lasting at least two years. Seventy-eight percent had a remission lasting eight years. Full recovery, meaning stable work and good relationships as well, was harder: about sixty percent reached it. So the symptoms do fade. Building a full life is the harder part, and that takes skills. B P D has one of the better long-term outlooks in psychiatry, especially with the right treatment."
+    },
+    {
+      "scene": "path",
+      "heading": "Who created DBT?",
+      "props": {
+        "items": [
+          { "t": "1970s–80s", "s": "Marsha Linehan, University of Washington", "at": "Marsha Linehan" },
+          { "t": "1991", "s": "first controlled trial", "at": "nineteen ninety-one" },
+          { "t": "1993", "s": "treatment manual published", "at": "nineteen ninety-three" },
+          { "t": "2011", "s": "Linehan shares her own story", "at": "two thousand eleven" }
+        ]
+      },
+      "text": "Dialectical behavior therapy was created by the American psychologist Marsha Linehan at the University of Washington. In the late nineteen seventies she set out to help the people nobody else could help: chronically suicidal patients. She began with standard behavior therapy, which focuses on change. Her patients felt criticized and walked out. She tried pure acceptance and warmth. They felt nothing was being done about their suffering. So she combined the two. In nineteen ninety-one she published the first controlled trial, and in nineteen ninety-three the treatment manual. In two thousand eleven she revealed something remarkable: as a teenager, she herself had been hospitalized with the same problems. She had vowed that if she got out of hell, she would go back and get others out."
+    },
+    {
+      "scene": "balance",
+      "heading": "What does “dialectical” mean?",
+      "props": { "left": "Acceptance", "leftSub": "You are doing the best you can", "right": "Change", "rightSub": "You need to do better", "center": "Both are true" },
+      "text": "The word dialectical means that two things that seem opposite can both be true. The central dialectic in D B T is acceptance and change. On one side: you are doing the best you can, and your pain makes sense. On the other side: you need to do better, try harder, and learn new behavior. Acceptance alone leaves you stuck. Change alone feels like an attack. D B T holds both at once, and keeps moving between them. The same idea replaces the word but with the word and. I am angry with you, and I love you. This is hard, and I can do it."
+    },
+    {
+      "scene": "list",
+      "heading": "Why DBT works",
+      "props": {
+        "layout": "column", "color": "#2bb3a3",
+        "items": [
+          { "t": "Suicide attempts cut by half", "s": "vs. expert therapists, 2006 trial", "at": "half as likely" },
+          { "t": "Fewer hospital and ER visits", "at": "emergency rooms" },
+          { "t": "People stay in treatment", "at": "drop out" },
+          { "t": "It teaches concrete skills", "at": "concrete skills" },
+          { "t": "It supports the therapist too", "at": "therapists" }
+        ]
+      },
+      "text": "Why is D B T successful? First, the evidence. In a major trial in two thousand six, women with B P D who received D B T were half as likely to attempt suicide as women treated by expert community therapists. They used emergency rooms and hospitals less, and were less likely to drop out. Dozens of trials since have confirmed that D B T reduces self-harm and improves daily functioning. Second, the method. D B T treats B P D as a skills deficit, not a character flaw. It teaches concrete skills, in a fixed order, and has people practice them in real life. And it supports the therapists as well, so they do not burn out."
+    },
+    {
+      "scene": "pillars",
+      "heading": "The four parts of standard DBT",
+      "props": {
+        "roof": "A life worth living",
+        "base": "Usually one year or more",
+        "items": [
+          { "t": "Individual therapy", "s": "weekly", "at": "individual therapy" },
+          { "t": "Skills group", "s": "weekly class", "at": "skills training group" },
+          { "t": "Phone coaching", "s": "between sessions", "at": "phone coaching" },
+          { "t": "Therapist team", "s": "consultation", "at": "consultation team" }
+        ]
+      },
+      "text": "Standard D B T has four parts that work together. One: weekly individual therapy, which keeps you motivated and applies the skills to your own life. Two: a weekly skills training group. It runs like a class, not like group therapy, with teaching and homework. Three: phone coaching. Between sessions you can briefly contact your therapist for help using a skill in the moment, before a crisis, not after. Four: a consultation team, where the therapists meet weekly to support each other. Together, these four parts hold up one goal, which Linehan calls a life worth living."
+    },
+    {
+      "scene": "list",
+      "heading": "The four skill modules",
+      "props": {
+        "layout": "grid2",
+        "items": [
+          { "t": "Mindfulness", "s": "acceptance · be present, without judging", "at": "Mindfulness" },
+          { "t": "Distress Tolerance", "s": "acceptance · survive a crisis without making it worse", "at": "Distress tolerance" },
+          { "t": "Emotion Regulation", "s": "change · understand and shift emotions", "at": "Emotion regulation" },
+          { "t": "Interpersonal Effectiveness", "s": "change · ask, say no, keep relationships", "at": "interpersonal effectiveness" }
+        ]
+      },
+      "text": "The skills come in four modules, and each one answers a problem of B P D. Mindfulness is the foundation: learning to be present and to observe without judging. It answers confusion about the self. Distress tolerance teaches you to survive a crisis without making it worse. It answers impulsivity. Those two are the acceptance skills. Emotion regulation teaches you to understand your emotions and to shift them. It answers the emotional storms. And interpersonal effectiveness teaches you to ask for what you need, to say no, and to keep your relationships and your self-respect. It answers the chaos in relationships. Those two are the change skills."
+    },
+    {
+      "scene": "title",
+      "props": { "kicker": "Next · Episode 2", "title": "How DBT Works", "subtitle": "Dialectics, treatment stages, chain analysis and the diary card" },
+      "text": "That is the map. B P D is a disorder of emotion regulation, born from biology meeting environment. It is painful, it is common, and it is treatable. In the next episode we open the engine of D B T: how treatment is organized, and the tools therapists use to turn a crisis into a lesson. See you there."
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": "ep3",
+  "number": 3,
+  "title": "Mindfulness",
+  "segments": [
+    {
+      "scene": "title",
+      "props": { "kicker": "DBT Crash Course · Episode 3 of 7", "title": "Mindfulness", "subtitle": "Wise Mind, and the “what” and “how” skills" },
+      "text": "Episode three: mindfulness. These are called the core skills of D B T, because every other skill depends on them. You cannot change what you do not notice."
+    },
+    {
+      "scene": "list",
+      "heading": "What mindfulness is",
+      "props": {
+        "layout": "row",
+        "items": [
+          { "t": "On purpose", "s": "you choose where attention goes", "at": "on purpose" },
+          { "t": "In this moment", "s": "not the past, not the future", "at": "present moment" },
+          { "t": "Without judging", "s": "not good, not bad: just what is", "at": "without judging" }
+        ]
+      },
+      "text": "Mindfulness has a simple definition. It is paying attention, on purpose, to the present moment, without judging it. That is all. It is not relaxation, it is not emptying the mind, and it is not a religion, although Marsha Linehan adapted it from Zen practice. For someone with B P D, the mind is often dragged into the past, into shame and regret, or thrown into the future, into dread. Meanwhile the emotion of the moment takes control of the body. Mindfulness trains one basic ability: to notice what is happening inside you and around you, while it is happening. That gap between a feeling and an action is where every other skill fits."
+    },
+    {
+      "scene": "list",
+      "heading": "Why practice it?",
+      "props": {
+        "layout": "column", "color": "#1f9d8f",
+        "items": [
+          { "t": "Less suffering, more happiness", "at": "reduce suffering" },
+          { "t": "You direct your mind", "s": "instead of your mind directing you", "at": "in charge" },
+          { "t": "See reality as it is", "s": "not as fear or shame paints it", "at": "reality as it is" }
+        ]
+      },
+      "text": "Linehan gives three goals for mindfulness practice. The first is to reduce suffering and increase happiness. Studies link regular practice with lower emotional reactivity and less rumination. The second is control of your mind. Ask yourself: who is in charge, me or my mind? Mindfulness is the practice of putting yourself back in charge of your attention. The third goal is to experience reality as it is, rather than as fear or shame paints it. Many crises begin with a story about what just happened, not with what happened."
+    },
+    {
+      "scene": "venn",
+      "heading": "Three states of mind",
+      "props": { "left": "Emotion Mind", "leftSub": "hot · ruled by feelings and urges", "right": "Reasonable Mind", "rightSub": "cool · ruled by facts and logic", "center": "Wise Mind", "centerSub": "", "leftAt": "emotion mind", "rightAt": "reasonable mind", "centerAt": "Where they overlap" },
+      "text": "D B T describes three states of mind. In emotion mind, your feelings are in control. Facts get bent to fit the mood, and you act on urges. I feel abandoned, so I have been abandoned. Emotion mind is not bad. It gives us passion, love, and courage. It becomes a problem when it is the only one driving. In reasonable mind, logic is in control. You plan, measure, and follow rules, and you ignore feelings and values. Reasonable mind builds bridges and pays bills, but on its own it is cold, and it can talk you into things that are sensible and wrong for you. Where they overlap is the third state: wise mind."
+    },
+    {
+      "scene": "list",
+      "heading": "Wise Mind",
+      "props": {
+        "layout": "grid2",
+        "items": [
+          { "t": "Feelings and facts together", "at": "both" },
+          { "t": "A quiet sense of knowing", "s": "often felt in the body", "at": "quiet" },
+          { "t": "Everyone has it", "s": "even if it is hard to reach", "at": "Everyone has" },
+          { "t": "The test of time", "s": "does it still feel right tomorrow?", "at": "still feel right" }
+        ]
+      },
+      "text": "Wise mind takes in both, what you feel and what you know, and adds something more: intuition, a sense of what is right for you in this situation. People often describe it as quiet. It may be felt in the body, in the center of the chest or the belly, as a kind of calm certainty, even when the decision is painful. Everyone has wise mind. Nobody is in it all the time, and under strong emotion it can be very hard to reach. Beware of emotion mind dressed up as wisdom: it feels urgent. One good test is time. If it is wise mind, the answer will still feel right tomorrow."
+    },
+    {
+      "scene": "breath",
+      "heading": "Practice: finding Wise Mind",
+      "props": {
+        "items": [
+          { "t": "Breathe in: “Wise”. Breathe out: “Mind”.", "at": "silently say the word wise" },
+          { "t": "Stone flake on the lake", "s": "sink slowly to the calm, clear bottom", "at": "flat stone" },
+          { "t": "Ask a question on the in-breath", "s": "listen on the out-breath", "at": "ask wise mind a question" },
+          { "t": "“Is this Wise Mind?”", "at": "is this wise mind" }
+        ]
+      },
+      "text": "Let us practice. Follow the sphere with your breathing. As you breathe in, silently say the word wise. As you breathe out, say mind. Keep your whole attention on those two words. Here is a second way. Imagine you are a small flat stone, thrown out onto a clear lake. You float slowly down through calm blue water, circling, until you settle on the sandy bottom, deep and still. That still place is always there. A third way: breathe in and ask wise mind a question. Breathe out, and listen for the answer. Do not give yourself the answer. Just listen. If nothing comes, try again later. And in daily life, before you act on a strong urge, pause and ask: is this wise mind?"
+    },
+    {
+      "scene": "list",
+      "heading": "Six core skills",
+      "props": {
+        "layout": "grid",
+        "items": [
+          { "t": "Observe", "s": "WHAT · just notice", "at": "observe" },
+          { "t": "Describe", "s": "WHAT · put words on it", "at": "describe" },
+          { "t": "Participate", "s": "WHAT · throw yourself in", "at": "participate" },
+          { "t": "Nonjudgmentally", "s": "HOW · facts, not good or bad", "at": "nonjudgmentally" },
+          { "t": "One-mindfully", "s": "HOW · one thing at a time", "at": "one-mindfully" },
+          { "t": "Effectively", "s": "HOW · do what works", "at": "effectively" }
+        ]
+      },
+      "text": "How do you get to wise mind? With six concrete skills, in two groups. The what skills are what you do: observe, describe, and participate. You do them one at a time. The how skills are the way you do them: nonjudgmentally, one-mindfully, and effectively. You use all three together. Let us take each one in turn."
+    },
+    {
+      "scene": "list",
+      "heading": "WHAT skill 1: Observe",
+      "props": {
+        "layout": "column",
+        "items": [
+          { "t": "Notice without words", "s": "sensations, sounds, thoughts, feelings", "at": "without putting words" },
+          { "t": "Teflon mind", "s": "let experiences slide through", "at": "Teflon" },
+          { "t": "Don’t push away, don’t cling", "at": "Do not push" },
+          { "t": "Watch thoughts like clouds", "at": "clouds" },
+          { "t": "Try it: 30 seconds of sounds", "at": "thirty seconds" }
+        ]
+      },
+      "text": "Observe means to notice your experience without putting words on it. The feeling of your feet on the floor. The sound of traffic. A thought passing by. A wave of sadness rising in your chest. Linehan calls the attitude Teflon mind: let experiences slide through without sticking. Do not push anything away, and do not cling to anything. You can watch your thoughts as if they were clouds crossing the sky, or boxes moving past on a conveyor belt. You are the one watching, not the cloud. Try it right now. For thirty seconds, just notice every sound you can hear, near and far. When your mind wanders, and it will, notice that too, and come back."
+    },
+    {
+      "scene": "dialogue",
+      "heading": "WHAT skill 2: Describe",
+      "props": {
+        "a": { "color": "#e2574f", "name": "Story", "mood": "storm" }, "b": { "color": "#1f9d8f", "name": "Describe", "mood": "calm" },
+        "items": [
+          { "who": "a", "t": "She hates me.", "at": "She hates me" },
+          { "who": "b", "t": "She did not say hello this morning.", "at": "did not say hello" },
+          { "who": "b", "t": "I notice the thought: “she hates me”.", "at": "I notice the thought" },
+          { "who": "b", "t": "I feel fear. My stomach is tight.", "at": "My stomach is tight" }
+        ]
+      },
+      "text": "Describe means putting words on what you observed, and only on what you observed. Just the facts, without interpretation. Compare two versions. The story: She hates me. The description: She did not say hello this morning. I notice the thought, she hates me. I feel fear. My stomach is tight. Do you see the difference? A thought is described as a thought, not as a fact. A feeling is named as a feeling. Research shows that simply naming an emotion calms the brain's alarm system. A useful phrase is: I am having the thought that. It puts a small, safe distance between you and whatever your mind is telling you."
+    },
+    {
+      "scene": "people",
+      "heading": "WHAT skill 3: Participate",
+      "props": {
+        "cast": [ { "color": "#1f9d8f", "mood": "warm" }, { "color": "#e08a2e", "mood": "warm" } ],
+        "items": [
+          { "t": "Throw yourself in", "at": "throw yourself" },
+          { "t": "Drop self-consciousness", "at": "self-conscious" },
+          { "t": "Become one with it", "at": "one with" },
+          { "t": "Go with the flow", "at": "flow" }
+        ]
+      },
+      "text": "Participate is the goal the first two skills lead to. It means to throw yourself completely into what you are doing, so that you are no longer watching yourself do it. Dancing, singing, playing with a child, even washing the dishes. You let go of being self-conscious and become one with the activity. Think of a moment when you were so absorbed that time disappeared. That was participating. For people who live with constant self-criticism, this skill is a holiday from the inner commentator. Practice it by choosing one activity a day and entering it fully. Go with the flow, and respond to what the moment needs."
+    },
+    {
+      "scene": "dialogue",
+      "heading": "HOW skill 1: Nonjudgmentally",
+      "props": {
+        "a": { "color": "#e2574f", "name": "Judgment", "mood": "sad" }, "b": { "color": "#1f9d8f", "name": "Facts", "mood": "calm" },
+        "items": [
+          { "who": "a", "t": "I’m such an idiot.", "at": "I am such an idiot" },
+          { "who": "b", "t": "I forgot the appointment.", "at": "I forgot the appointment" },
+          { "who": "b", "t": "I feel embarrassed.", "at": "I feel embarrassed" },
+          { "who": "b", "t": "I’ll set a reminder next time.", "at": "set a reminder" }
+        ]
+      },
+      "text": "Now the how skills. The first is to take a nonjudgmental stance. See what is there, without sorting it into good and bad, should and should not. Judgments are shortcuts, and they add fuel to emotions. Listen. I am such an idiot. Now the same event without judgment. I forgot the appointment. I feel embarrassed. I will set a reminder next time. The facts are the same, but the shame is far lower, and there is a way forward. Being nonjudgmental does not mean approving. You can still say something is harmful, or that you do not like it. You describe consequences and preferences instead of labels. And when you catch yourself judging, do not judge your judging. Just notice it, and let it go."
+    },
+    {
+      "scene": "list",
+      "heading": "HOW skill 2: One-mindfully",
+      "props": {
+        "layout": "column", "color": "#6474d6",
+        "items": [
+          { "t": "One thing at a time", "at": "one thing at a time" },
+          { "t": "When you eat, eat. When you walk, walk.", "at": "When you eat" },
+          { "t": "Distractions: notice, let go, return", "at": "let them go" },
+          { "t": "Past and future pain are optional right now", "at": "only this one moment" }
+        ]
+      },
+      "text": "The second how skill is one-mindfully. Do one thing at a time, with your whole attention. When you eat, eat. When you walk, walk. When you worry, worry, but do only that. When distractions pull at you, notice them, let them go, and return, again and again. This is the opposite of how most of us live, with a phone in one hand and our mind somewhere else. It matters especially in a crisis. Much of the pain in a bad moment is not from the moment itself. It is from adding every past hurt and every imagined future one. One-mindfully means you only have to cope with only this one moment. And one moment is nearly always bearable."
+    },
+    {
+      "scene": "balance",
+      "heading": "HOW skill 3: Effectively",
+      "props": { "left": "Being right", "leftSub": "proving a point, getting even", "right": "Being effective", "rightSub": "doing what works for my goal", "center": "What is my goal here?", "leftAt": "being right", "rightAt": "what works", "centerAt": "what is my goal" },
+      "text": "The third how skill is effectively. It means doing what works, rather than what feels fair or justified. Emotion mind cares about being right, about proving a point, and about getting even. Effectiveness cares about your goal. Imagine a waiter brings the wrong order and is rude about it. You could make a scene. You would be in the right. But if your goal was a pleasant evening with a friend, the effective move is to ask calmly for the correct dish. Play by the rules of the situation you are actually in, not the one you think should exist. In any heated moment, ask yourself: what is my goal here? And then: will what I am about to do get me closer to it, or further away?"
+    },
+    {
+      "scene": "breath",
+      "heading": "Practice: one mindful minute",
+      "props": {
+        "items": [
+          { "t": "Observe the breath", "s": "where do you feel it most?", "at": "Find the place" },
+          { "t": "Describe what pulls you away", "s": "“thought” · “itch” · “sound”", "at": "label it" },
+          { "t": "Return, without judging", "s": "each return is the exercise", "at": "gently return" }
+        ]
+      },
+      "text": "Let us put the skills together in a one-minute practice. Sit comfortably. Let your eyes rest on the sphere, or close them. Find the place where you feel your breathing most clearly: the nostrils, the chest, or the belly. Just observe it. You do not need to change it. Sooner or later your mind will wander. When it does, label it with one word, thought, or itch, or sound. And then gently return to the breath, without criticizing yourself. Wandering is not failing. Each time you notice and come back, that is the exercise. That is one repetition for the muscle of attention. Stay with it a few more breaths."
+    },
+    {
+      "scene": "list",
+      "heading": "When it feels hard",
+      "props": {
+        "layout": "column", "color": "#e08a2e",
+        "items": [
+          { "t": "“I can’t stop my thoughts”", "s": "you don’t have to: just notice them", "at": "cannot stop my thoughts" },
+          { "t": "“It makes me feel worse”", "s": "eyes open, focus outside, keep it short", "at": "feel worse" },
+          { "t": "“I have no time”", "s": "tie it to something you already do", "at": "no time" }
+        ]
+      },
+      "text": "Some honest warnings. Many people say, I cannot stop my thoughts. You do not have to. The goal is to notice them, not to stop them. Others say, when I look inside, I feel worse. That is common, especially after trauma. If so, keep your eyes open and practice on things outside you: sounds, colors, the feeling of an object in your hand. Keep it short, one to three minutes. And some say, I have no time. So tie the practice to something you already do: brushing your teeth, the first sip of coffee, the walk to the bus. Mindfulness is not something you are good or bad at. It is something you do, or do not do, today."
+    },
+    {
+      "scene": "people",
+      "heading": "Mindfulness for families",
+      "props": {
+        "cast": [ { "color": "#e08a2e", "mood": "calm" }, { "color": "#1f9d8f", "mood": "calm" }, { "color": "#6474d6", "mood": "calm" } ],
+        "items": [
+          { "t": "Name your own state of mind", "at": "emotion mind right now" },
+          { "t": "Describe, don’t judge", "at": "Describe" },
+          { "t": "One thing at a time", "at": "one issue" },
+          { "t": "Right, or effective?", "at": "effective" }
+        ]
+      },
+      "text": "These skills are for families too. In an argument, it helps enormously if anyone can say: I am in emotion mind right now. I need ten minutes. Describe instead of judging. Not, you are being manipulative, but, you have called me six times this hour, and I am feeling overwhelmed. Stay with one issue at a time, rather than every grievance from the last ten years. And keep asking the question of effectiveness. Do I want to win this argument, or do I want a relationship with my daughter? When one person in a family becomes less judgmental, the temperature drops for everyone."
+    },
+    {
+      "scene": "title",
+      "props": { "kicker": "Next · Episode 4", "title": "Distress Tolerance", "subtitle": "How to survive a crisis without making it worse" },
+      "text": "That is mindfulness: three states of mind, the what skills, and the how skills. Practice a little every day. In the next episode we turn to the emergency kit: what to do when the pain is at ten out of ten, and every urge is screaming. Distress tolerance."
+    }
+  ]
+}

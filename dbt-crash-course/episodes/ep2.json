@@ -1,0 +1,208 @@
+{
+  "id": "ep2",
+  "number": 2,
+  "title": "How DBT Works",
+  "segments": [
+    {
+      "scene": "title",
+      "props": { "kicker": "DBT Crash Course · Episode 2 of 7", "title": "How DBT Works", "subtitle": "Assumptions, dialectics, stages, the diary card and chain analysis" },
+      "text": "Welcome back. In episode one we met borderline personality disorder and the therapy built for it. Now we open the engine. How does D B T actually work, week by week?"
+    },
+    {
+      "scene": "curve",
+      "heading": "Problem behaviors are solutions",
+      "props": {
+        "yLabel": "Emotional pain", "xLabel": "Time",
+        "lines": [
+          { "label": "Pain rises", "color": "#e2574f", "peak": 0.9, "rise": 0.12, "decay": 0.9, "at": "pain climbs" },
+          { "label": "After the behavior: fast relief", "color": "#1f9d8f", "peak": 0.9, "rise": 0.12, "decay": 0.06, "at": "the pain drops" }
+        ]
+      },
+      "text": "D B T starts from one key idea. The behaviors that look like the problem, such as self-harm, rage, drinking, or threatening to leave, are actually attempts at a solution. Emotional pain climbs until it feels unbearable. The person does something drastic, and the pain drops, quickly. That fast relief teaches the brain to do it again next time. So the behavior is not madness or manipulation. It is learned, and it works, in the short term. Which means it can be unlearned, if we give the person something else that works. That something else is skills."
+    },
+    {
+      "scene": "list",
+      "heading": "The DBT assumptions",
+      "props": {
+        "layout": "column", "numbered": true,
+        "items": [
+          { "t": "People are doing the best they can", "at": "One. People" },
+          { "t": "They want to improve", "at": "Two. They want" },
+          { "t": "They need to do better, try harder, be more motivated", "at": "Three." },
+          { "t": "They may not have caused their problems, but must solve them", "at": "Four." },
+          { "t": "New behavior must be learned in every part of life", "at": "Five." },
+          { "t": "Patients cannot fail in DBT", "at": "Six." }
+        ]
+      },
+      "text": "Every D B T therapist agrees to a set of assumptions about the people they treat. They are worth learning by heart, especially for families. One. People are doing the best they can. Two. They want to improve. Three. And yet, they need to do better, try harder, and be more motivated to change. Four. They may not have caused all of their own problems, but they have to solve them anyway. Five. New behavior has to be learned in every part of life, not only in the therapy room. Six. Patients cannot fail in D B T. If someone does not improve, the treatment or the therapist has failed, not the person. Notice that assumptions one and three seem to contradict each other. That is deliberate. That is dialectics."
+    },
+    {
+      "scene": "list",
+      "heading": "Dialectical thinking",
+      "props": {
+        "layout": "row",
+        "items": [
+          { "t": "Everything is connected", "s": "my behavior affects you, yours affects me", "at": "everything is connected" },
+          { "t": "Change is constant", "s": "no feeling lasts forever", "at": "change is the only constant" },
+          { "t": "Opposites can both be true", "s": "look for what is left out", "at": "opposites can both be true" },
+          { "t": "“And”, not “but”", "s": "I love you AND I am angry", "at": "the word and" }
+        ]
+      },
+      "text": "Dialectical thinking is the cure for black-and-white thinking. It rests on a few ideas. First, everything is connected. My behavior affects you, and yours affects me, so nobody is the single cause of a conflict. Second, change is the only constant. No feeling, however terrible, lasts forever. Third, opposites can both be true. When you are stuck, ask: what am I leaving out? Where is the grain of truth on the other side? In daily speech, this means replacing but with the word and. I love you, and I am angry with you. I want to stop, and part of me does not. You did your best as a parent, and I was hurt."
+    },
+    {
+      "scene": "balance",
+      "heading": "The therapist’s balance",
+      "props": { "left": "Validation", "leftSub": "Your feelings make sense", "right": "Problem solving", "rightSub": "Let’s change what you do", "center": "Both, in every session", "leftAt": "validation", "rightAt": "problem solving", "centerAt": "moves back and forth" },
+      "text": "The same balance shapes every session. On one side is validation. The therapist looks for what makes sense in your feelings and says so, out loud. On the other side is problem solving. The therapist pushes, coaches, and teaches you to act differently. A good D B T therapist moves back and forth between the two, sometimes within one sentence. Too much validation, and nothing changes. Too much pushing, and you feel attacked and shut down. Families can learn this same balance, and we will practice it in episode seven."
+    },
+    {
+      "scene": "path",
+      "heading": "The stages of treatment",
+      "props": {
+        "items": [
+          { "t": "Pre-treatment", "s": "agree on goals, commit", "at": "pre-treatment" },
+          { "t": "Stage 1", "s": "get behavior under control", "at": "Stage one" },
+          { "t": "Stage 2", "s": "feel emotions, heal trauma", "at": "Stage two" },
+          { "t": "Stage 3", "s": "ordinary happiness and unhappiness", "at": "Stage three" },
+          { "t": "Stage 4", "s": "joy, meaning, freedom", "at": "Stage four" }
+        ]
+      },
+      "text": "D B T moves through stages. It begins with pre-treatment, a few sessions in which you and the therapist agree on goals and you make a commitment, usually for a year. Stage one is about going from being out of control to being in control of your behavior. Most of this course lives here. Stage two addresses what Linehan calls quiet desperation. The behavior is under control, but the suffering continues, and this is where trauma is treated. Stage three works on ordinary happiness and unhappiness: work, relationships, self-respect. Stage four, for those who want it, is about a sense of meaning, joy, and freedom. The order matters. You do not open up trauma while your life is still in danger."
+    },
+    {
+      "scene": "list",
+      "heading": "Stage 1: what gets treated first",
+      "props": {
+        "layout": "column", "numbered": true,
+        "items": [
+          { "t": "Life-threatening behavior", "s": "suicide attempts, self-harm, urges", "at": "life-threatening behavior" },
+          { "t": "Therapy-interfering behavior", "s": "missing sessions, not doing homework", "at": "therapy-interfering" },
+          { "t": "Quality-of-life-interfering behavior", "s": "addiction, housing, relationships, work", "at": "quality of life" },
+          { "t": "Learning skills", "s": "replacing old behavior with new", "at": "skills to replace" }
+        ]
+      },
+      "text": "With so many problems at once, where do you begin? D B T uses a strict order of priorities, so that each session is not hijacked by the crisis of the week. First comes life-threatening behavior: suicide attempts, self-harm, and strong urges for either. Second comes therapy-interfering behavior, by the patient or by the therapist. Missing sessions, arriving late, not doing homework. Treatment cannot work if it is not happening. Third comes behavior that seriously damages your quality of life, such as addiction, losing housing, violent arguments, or not working. And through all of it, the fourth task: learning the skills to replace the old behavior."
+    },
+    {
+      "scene": "list",
+      "heading": "The diary card",
+      "props": {
+        "layout": "grid",
+        "items": [
+          { "t": "Urges", "s": "self-harm, suicide, substances: 0 to 5", "at": "urges" },
+          { "t": "Emotions", "s": "sadness, shame, anger, fear, joy: 0 to 5", "at": "emotions" },
+          { "t": "Actions", "s": "what you actually did", "at": "what you actually did" },
+          { "t": "Skills used", "s": "tick each skill you tried", "at": "which skills" },
+          { "t": "Every day", "s": "two or three minutes", "at": "every day" },
+          { "t": "Sets the agenda", "s": "highest priority first", "at": "agenda" }
+        ]
+      },
+      "text": "How does the therapist know what happened during the week? Through the diary card. It is a single page that you fill in every day. It takes two or three minutes. You rate your urges to self-harm, to attempt suicide, or to use substances, from zero to five. You rate your main emotions the same way. You note what you actually did. And you tick which skills you tried, and whether they helped. At the start of each session the therapist reads the card, and it sets the agenda, with the highest priority first. The diary card also trains something precious: noticing your own inner states, day by day, before they explode."
+    },
+    {
+      "scene": "path",
+      "heading": "Chain analysis: the links",
+      "props": {
+        "items": [
+          { "t": "Vulnerability", "s": "tired, hungry, ill, stressed", "at": "vulnerability" },
+          { "t": "Prompting event", "s": "what set it off", "at": "prompting event" },
+          { "t": "Links", "s": "thoughts, feelings, body, actions", "at": "the links" },
+          { "t": "Problem behavior", "s": "exactly what happened", "at": "problem behavior itself" },
+          { "t": "Consequences", "s": "short term and long term", "at": "consequences" }
+        ]
+      },
+      "text": "The most important tool in D B T is the behavioral chain analysis. When a problem behavior happens, you and your therapist reconstruct it like detectives, link by link. Not to blame, but to understand. The chain has five parts. First, vulnerability: what made you more sensitive that day? Poor sleep, hunger, illness, stress. Second, the prompting event: the specific moment that set things off. Third, the links: every thought, feeling, body sensation, and action that followed, in order. Fourth, the problem behavior itself, described precisely. And fifth, the consequences, both the immediate relief and the later costs, for you and for other people."
+    },
+    {
+      "scene": "path",
+      "heading": "A chain, step by step",
+      "props": {
+        "items": [
+          { "t": "4 hours of sleep", "s": "skipped lunch", "at": "four hours" },
+          { "t": "No reply by 6 p.m.", "s": "partner is silent", "at": "has not replied" },
+          { "t": "“He’s leaving me”", "s": "panic, then shame", "at": "leaving me" },
+          { "t": "30 angry messages", "s": "then self-harm", "at": "thirty" },
+          { "t": "Relief, then shame", "s": "partner frightened", "at": "relief" }
+        ]
+      },
+      "text": "Here is an example. Maya slept four hours and skipped lunch. That is the vulnerability. At six in the evening her partner still has not replied to her message. That is the prompting event. Now the links. A thought: he is leaving me. Her heart pounds. Panic rises to nine out of ten. Then a second thought: I am too much, I always ruin everything. Shame floods in. She sends thirty angry messages, and then she hurts herself. That is the problem behavior. The consequences: a few minutes of relief. Then more shame. Her partner comes home frightened and angry, and the fear of being left becomes more real than before."
+    },
+    {
+      "scene": "list",
+      "heading": "Solution analysis: breaking the chain",
+      "props": {
+        "layout": "column",
+        "items": [
+          { "t": "Sleep and food", "s": "PLEASE skills lower vulnerability", "at": "sleep and regular meals" },
+          { "t": "Check the facts", "s": "“no reply” is not “leaving”", "at": "check the facts" },
+          { "t": "Cold water, paced breathing", "s": "TIPP skills at the peak", "at": "cold water" },
+          { "t": "Ask skillfully", "s": "DEAR MAN instead of 30 messages", "at": "ask" },
+          { "t": "Repair", "s": "make it right afterwards", "at": "repair" }
+        ]
+      },
+      "text": "A chain can be broken at any link, and that is the next step: solution analysis. For every link, you ask what skill could have gone here. More sleep and regular meals would have lowered the vulnerability. At the first thought, Maya could check the facts: no reply does not mean he is leaving. He is usually in meetings until six. At the peak of panic, she could use cold water and paced breathing to bring her body down. Then she could ask for what she needs, calmly, with one message instead of thirty. And afterwards comes repair: making things right with the people who were affected. You will learn every one of these skills in the coming episodes. Each chain you analyze makes the next crisis a little easier to stop."
+    },
+    {
+      "scene": "list",
+      "heading": "Building commitment",
+      "props": {
+        "layout": "grid2",
+        "items": [
+          { "t": "Pros and cons", "s": "of changing, and of staying the same", "at": "pros and cons" },
+          { "t": "Foot in the door", "s": "start with a small promise", "at": "small" },
+          { "t": "Devil’s advocate", "s": "you argue for change yourself", "at": "argues against" },
+          { "t": "Freedom to choose", "s": "it is your life, and there are consequences", "at": "free to choose" }
+        ]
+      },
+      "text": "None of this works without commitment, and commitment is not a one-time decision. It leaks away, and has to be rebuilt again and again. D B T therapists use specific strategies. They weigh the pros and cons, of changing and of staying the same. They start small: can you commit to no self-harm until our next session? They play devil's advocate. The therapist argues against the treatment, so that you find yourself making the case for change. And they remind you that you are free to choose. It is your life. At the same time, if you want that life to be different, the old way will not get you there. Slipping is expected. What matters is recommitting, as many times as it takes."
+    },
+    {
+      "scene": "dialogue",
+      "heading": "Phone coaching",
+      "props": {
+        "a": { "color": "#1f9d8f", "name": "Maya", "mood": "storm" }, "b": { "color": "#6474d6", "name": "Therapist" },
+        "items": [
+          { "who": "a", "t": "Urge is 8 out of 10. I haven’t done anything.", "at": "My urge" },
+          { "who": "b", "t": "Good call. What have you tried?", "at": "What have you tried" },
+          { "who": "a", "t": "Cold water. It helped a little.", "at": "Cold water" },
+          { "who": "b", "t": "Now paced breathing, five minutes. Then text me.", "at": "paced breathing" }
+        ]
+      },
+      "text": "Phone coaching is how skills leave the therapy room. The rule is simple: call before the crisis behavior, not after. A coaching call is short, five to ten minutes, and it is about skills, not about talking through the whole problem. It might sound like this. My urge is at eight out of ten. I have not done anything yet. The therapist asks: What have you tried? Cold water. It helped a little. Then the therapist coaches the next step: now do paced breathing for five minutes, and text me afterwards. Many programs also have a twenty-four hour rule. After self-harm, there is no coaching for a day, because help is meant to reward skillful behavior, not the crisis."
+    },
+    {
+      "scene": "path",
+      "heading": "How a skill is learned",
+      "props": {
+        "items": [
+          { "t": "Learn it", "s": "understand the steps", "at": "you learn it" },
+          { "t": "Practice it", "s": "when calm, every day", "at": "you practice it" },
+          { "t": "Use it everywhere", "s": "home, work, relationships", "at": "you use it" },
+          { "t": "It becomes automatic", "s": "like driving a car", "at": "automatic" }
+        ]
+      },
+      "text": "A skill goes through steps before it can save you. First you learn it. You understand what it is and how to do it. Then you practice it, when you are calm, every day, the way a firefighter drills before there is a fire. Then you use it in real situations, at home, at work, and in your relationships. With enough repetition it becomes automatic, like driving a car. This is why knowing about a skill is not enough. Nobody learns to swim by reading. In the standard program, people go through all the modules twice, so that every skill is met at least two times in a year."
+    },
+    {
+      "scene": "list",
+      "heading": "How to use this course",
+      "props": {
+        "layout": "column", "color": "#1f9d8f",
+        "items": [
+          { "t": "One skill at a time", "at": "one skill" },
+          { "t": "Practice daily, when calm", "at": "every day" },
+          { "t": "Write it down", "s": "a notebook or a diary card", "at": "Write down" },
+          { "t": "Share the names with your family", "s": "a common language", "at": "shared language" },
+          { "t": "Find a trained DBT therapist", "at": "trained" }
+        ]
+      },
+      "text": "So here is how to use the rest of this course. Take one skill at a time. Pause the video and try it. Practice every day, especially on good days. Write down what you tried and what happened, in a notebook or on a diary card. If you are a family member, learn the names of the skills too. A shared language, such as, do you need a minute to use a skill, can stop a fight before it starts. And if you can, find a trained D B T therapist or skills group. This course can teach you the skills. A therapist helps you use them when it counts."
+    },
+    {
+      "scene": "title",
+      "props": { "kicker": "Next · Episode 3", "title": "Mindfulness", "subtitle": "Wise Mind, and the “what” and “how” skills" },
+      "text": "You now know how the treatment is built: its assumptions, its stages, its priorities, the diary card, and the chain analysis. Next comes the first and most basic set of skills. The one every other skill depends on. Mindfulness."
+    }
+  ]
+}
