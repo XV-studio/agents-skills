@@ -1,0 +1,1734 @@
+[
+ {
+  "scene": "title",
+  "props": {
+   "kicker": "DBT Crash Course · Episode 7 of 7",
+   "title": "For Families and Loved Ones",
+   "subtitle": "Validation, limits, crisis plans and looking after yourself",
+   "cast": [
+    {
+     "who": "mom",
+     "x": -1.7,
+     "s": 0.7,
+     "mood": "love"
+    },
+    {
+     "who": "maya",
+     "x": 0,
+     "s": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "dad",
+     "x": 1.7,
+     "s": 0.7,
+     "mood": "love"
+    }
+   ]
+  }
+ },
+ {
+  "scene": "toon",
+  "props": {
+   "set": "room",
+   "actors": {
+    "mom": {
+     "who": "mom",
+     "x": -2.4,
+     "face": 0.5,
+     "mood": "ashamed"
+    },
+    "m": {
+     "who": "maya",
+     "x": 0.4,
+     "mood": "sad"
+    },
+    "dad": {
+     "who": "dad",
+     "x": 2.9,
+     "face": -0.5,
+     "mood": "sad"
+    }
+   },
+   "objs": {
+    "st": {
+     "k": "stairs",
+     "x": 0.4,
+     "y": 1.1,
+     "s": 0.7,
+     "show": false
+    },
+    "ho": {
+     "k": "house",
+     "x": -4.3,
+     "y": 0.2,
+     "s": 1.0,
+     "show": false
+    }
+   },
+   "beats": [
+    {
+     "at": "You did not cause this disorder",
+     "mom": {
+      "say": "Did I cause this?",
+      "think": true
+     },
+     "label": "1. You did not cause it on your own"
+    },
+    {
+     "at": "nobody chose either one",
+     "mom": {
+      "say": "",
+      "mood": "sad"
+     },
+     "label": "Sensitivity + a poor fit. Nobody chose it."
+    },
+    {
+     "at": "You cannot cure it for them",
+     "st": {
+      "show": true
+     },
+     "m": {
+      "pose": "point"
+     },
+     "label": "2. You cannot cure it for them"
+    },
+    {
+     "at": "what you do matters a great deal",
+     "st": {
+      "show": false
+     },
+     "m": {
+      "pose": "down"
+     },
+     "mom": {
+      "mood": "calm",
+      "pose": "heart"
+     },
+     "dad": {
+      "mood": "calm"
+     },
+     "label": "3. What you do matters a great deal"
+    },
+    {
+     "at": "the home becomes calmer",
+     "ho": {
+      "show": true
+     },
+     "m": {
+      "mood": "calm"
+     },
+     "label": "Families who learn skills: less stress, a calmer home"
+    },
+    {
+     "at": "the environment can change",
+     "mom": {
+      "mood": "love",
+      "x": -1.4
+     },
+     "dad": {
+      "mood": "love",
+      "x": 2.1
+     },
+     "m": {
+      "mood": "happy"
+     },
+     "label": "Not the cause. Not the cure. Part of the environment."
+    }
+   ]
+  }
+ },
+ {
+  "scene": "toon",
+  "props": {
+   "set": "night",
+   "actors": {
+    "m": {
+     "who": "maya",
+     "x": 1.4,
+     "face": -0.5,
+     "mood": "angry",
+     "pose": "up"
+    },
+    "dad": {
+     "who": "dad",
+     "x": -1.8,
+     "face": 0.5
+    }
+   },
+   "objs": {
+    "g": {
+     "k": "gauge",
+     "x": 4.0,
+     "y": 0.5,
+     "s": 1.0,
+     "v": 0.95,
+     "show": false,
+     "t": "Her pain"
+    },
+    "bu": {
+     "k": "buoy",
+     "x": -0.2,
+     "y": 0.3,
+     "s": 0.9,
+     "show": false
+    }
+   },
+   "beats": [
+    {
+     "at": "screams at you",
+     "m": {
+      "say": "I hate you! I’m leaving!"
+     },
+     "dad": {
+      "mood": "scared",
+      "pose": "shrug"
+     }
+    },
+    {
+     "at": "she is doing this to control me",
+     "m": {
+      "say": ""
+     },
+     "dad": {
+      "say": "She’s doing this to control me.",
+      "think": true,
+      "mood": "angry",
+      "pose": "cross"
+     },
+     "label": "The natural reading: manipulation"
+    },
+    {
+     "at": "Almost always, that is wrong",
+     "dad": {
+      "say": "",
+      "mood": "think",
+      "pose": "down"
+     },
+     "label": "Almost always wrong"
+    },
+    {
+     "at": "an attempt to stop unbearable pain",
+     "g": {
+      "show": true
+     },
+     "m": {
+      "mood": "storm",
+      "pose": "hug"
+     },
+     "label": "An attempt to stop unbearable pain"
+    },
+    {
+     "at": "does not mean the behavior is acceptable",
+     "label": "Not acceptable. But the cause is pain, not malice."
+    },
+    {
+     "at": "from anger toward",
+     "dad": {
+      "mood": "sad",
+      "pose": "heart"
+     },
+     "label": "Your anger turns toward concern"
+    },
+    {
+     "at": "a drowning person",
+     "bu": {
+      "show": true
+     },
+     "dad": {
+      "pose": "reach",
+      "mood": "love"
+     },
+     "label": "Drowning, not attacking"
+    }
+   ]
+  }
+ },
+ {
+  "scene": "toon",
+  "props": {
+   "set": "room",
+   "actors": {
+    "mom": {
+     "who": "mom",
+     "x": -1.7,
+     "face": 0.5,
+     "pose": "phone",
+     "hold": "phone"
+    },
+    "m": {
+     "who": "maya",
+     "x": 1.7,
+     "face": -0.5,
+     "mood": "storm",
+     "pose": "hug"
+    }
+   },
+   "objs": {
+    "g": {
+     "k": "gauge",
+     "x": 4.1,
+     "y": 0.5,
+     "s": 1.0,
+     "v": 0.9,
+     "show": false
+    },
+    "cl": {
+     "k": "clock",
+     "x": -4.1,
+     "y": 0.6,
+     "s": 0.9,
+     "show": false
+    }
+   },
+   "beats": [
+    {
+     "at": "give your full attention",
+     "g": {
+      "show": true
+     },
+     "mom": {
+      "pose": "down",
+      "hold": ""
+     },
+     "label": "1. Stop. Give your full attention."
+    },
+    {
+     "at": "say what you see",
+     "label": "2. Say what you see, as a guess"
+    },
+    {
+     "at": "You seem really hurt",
+     "mom": {
+      "say": "You seem really hurt.",
+      "pose": "heart",
+      "mood": "love"
+     }
+    },
+    {
+     "at": "find the part that makes sense",
+     "label": "3. Find what makes sense, and say it"
+    },
+    {
+     "at": "Of course you were scared",
+     "mom": {
+      "say": "Of course you were scared when I didn’t answer."
+     },
+     "m": {
+      "mood": "sad",
+      "pose": "down"
+     },
+     "g": {
+      "v": 0.6
+     }
+    },
+    {
+     "at": "stop there",
+     "mom": {
+      "say": "",
+      "pose": "down"
+     },
+     "cl": {
+      "show": true
+     },
+     "label": "4. Stop there. No “but”. No advice. Wait."
+    },
+    {
+     "at": "the emotion drops within a minute",
+     "g": {
+      "v": 0.25
+     },
+     "m": {
+      "mood": "calm"
+     },
+     "label": "The emotion drops. Then you can solve."
+    }
+   ]
+  }
+ },
+ {
+  "scene": "toon",
+  "props": {
+   "set": "room",
+   "actors": {
+    "dad": {
+     "who": "dad",
+     "x": -1.7,
+     "face": 0.5
+    },
+    "m": {
+     "who": "maya",
+     "x": 1.7,
+     "face": -0.5,
+     "mood": "sad"
+    }
+   },
+   "objs": {
+    "g": {
+     "k": "gauge",
+     "x": 4.1,
+     "y": 0.5,
+     "s": 1.0,
+     "v": 0.4,
+     "show": false
+    },
+    "x": {
+     "k": "cross",
+     "x": -4.1,
+     "y": 0.6,
+     "s": 0.9,
+     "show": false
+    },
+    "ear": {
+     "k": "ear",
+     "x": -4.1,
+     "y": 0.6,
+     "s": 0.9,
+     "show": false
+    }
+   },
+   "beats": [
+    {
+     "at": "You are overreacting",
+     "g": {
+      "show": true
+     },
+     "x": {
+      "show": true
+     },
+     "dad": {
+      "say": "You’re overreacting.",
+      "pose": "shrug"
+     },
+     "label": "Invalidation, said with love"
+    },
+    {
+     "at": "It is not that bad",
+     "dad": {
+      "say": "It’s not that bad."
+     },
+     "g": {
+      "v": 0.5
+     }
+    },
+    {
+     "at": "Just think positive",
+     "dad": {
+      "say": "Just think positive!"
+     },
+     "g": {
+      "v": 0.6
+     }
+    },
+    {
+     "at": "After everything we have done",
+     "dad": {
+      "say": "After everything we’ve done for you…"
+     },
+     "g": {
+      "v": 0.7
+     },
+     "m": {
+      "mood": "ashamed"
+     }
+    },
+    {
+     "at": "You were fine an hour ago",
+     "dad": {
+      "say": "You were fine an hour ago."
+     },
+     "g": {
+      "v": 0.8
+     }
+    },
+    {
+     "at": "your inner experience is wrong",
+     "dad": {
+      "say": ""
+     },
+     "label": "The message: “your inner experience is wrong”"
+    },
+    {
+     "at": "the emotion gets louder",
+     "g": {
+      "v": 1
+     },
+     "m": {
+      "mood": "storm",
+      "pose": "up"
+     },
+     "label": "So the emotion gets louder, to be believed"
+    },
+    {
+     "at": "I am sorry",
+     "x": {
+      "show": false
+     },
+     "ear": {
+      "show": true
+     },
+     "dad": {
+      "say": "I’m sorry. That came out wrong.",
+      "pose": "heart",
+      "mood": "sad"
+     },
+     "m": {
+      "pose": "down",
+      "mood": "sad"
+     },
+     "label": "Repair it on the spot"
+    },
+    {
+     "at": "Tell me again",
+     "dad": {
+      "say": "Tell me again. I’m listening."
+     },
+     "g": {
+      "v": 0.4
+     },
+     "m": {
+      "mood": "calm"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "scene": "toon",
+  "props": {
+   "set": "room",
+   "actors": {
+    "mom": {
+     "who": "mom",
+     "x": -1.5,
+     "face": 0.5
+    },
+    "m": {
+     "who": "maya",
+     "x": 1.8,
+     "face": -0.5,
+     "mood": "angry",
+     "pose": "up"
+    }
+   },
+   "objs": {
+    "h": {
+     "k": "heart",
+     "x": -4.2,
+     "y": 0.7,
+     "s": 0.8,
+     "show": false,
+     "t": "The feeling: valid"
+    },
+    "st": {
+     "k": "stop",
+     "x": 4.2,
+     "y": 0.6,
+     "s": 0.9,
+     "show": false,
+     "t": "The behavior: not okay"
+    },
+    "sc": {
+     "k": "scale",
+     "x": 0.2,
+     "y": 1.0,
+     "s": 0.9,
+     "v": 0.5,
+     "show": false
+    }
+   },
+   "beats": [
+    {
+     "at": "validating means giving in",
+     "label": "Validating is not giving in"
+    },
+    {
+     "at": "You validate the feeling",
+     "h": {
+      "show": true
+     }
+    },
+    {
+     "at": "the behavior, or the facts",
+     "st": {
+      "show": true
+     }
+    },
+    {
+     "at": "I can see how furious you are",
+     "mom": {
+      "say": "I can see how furious you are.",
+      "pose": "heart"
+     }
+    },
+    {
+     "at": "And I will not be shouted at",
+     "mom": {
+      "say": "AND I will not be shouted at.",
+      "pose": "hips"
+     }
+    },
+    {
+     "at": "I am going to the other room",
+     "mom": {
+      "say": "I’ll be back in twenty minutes.",
+      "pose": "down",
+      "x": -3.0
+     },
+     "m": {
+      "pose": "down",
+      "mood": "sad"
+     }
+    },
+    {
+     "at": "Both halves are true",
+     "mom": {
+      "say": ""
+     },
+     "sc": {
+      "show": true
+     },
+     "label": "Both halves are true"
+    },
+    {
+     "at": "acceptance, and change",
+     "label": "Acceptance AND change, in one sentence"
+    }
+   ]
+  }
+ },
+ {
+  "scene": "toon",
+  "props": {
+   "set": "room",
+   "actors": {
+    "p": {
+     "who": "partner",
+     "x": -0.8
+    }
+   },
+   "objs": {
+    "sh": {
+     "k": "shield",
+     "x": 2.8,
+     "y": 0.5,
+     "s": 1.2,
+     "show": false
+    },
+    "ph": {
+     "k": "phone",
+     "x": 2.8,
+     "y": 0.4,
+     "s": 1.1,
+     "n": 4,
+     "show": false
+    },
+    "cl": {
+     "k": "clock",
+     "x": 2.8,
+     "y": 0.6,
+     "s": 1.0,
+     "show": false
+    },
+    "cal": {
+     "k": "calendar",
+     "x": 2.8,
+     "y": 0.6,
+     "s": 1.0,
+     "v": 1,
+     "show": false
+    }
+   },
+   "beats": [
+    {
+     "at": "observing your own limits",
+     "sh": {
+      "show": true
+     },
+     "p": {
+      "pose": "heart"
+     },
+     "label": "Not their boundaries: YOUR limits"
+    },
+    {
+     "at": "what you will do",
+     "label": "What I can live with, and what I will do"
+    },
+    {
+     "at": "you must stop calling me at work",
+     "sh": {
+      "show": false
+     },
+     "ph": {
+      "show": true
+     },
+     "p": {
+      "say": "You must stop calling me at work!",
+      "pose": "point",
+      "mood": "angry"
+     },
+     "label": "A rule for them…"
+    },
+    {
+     "at": "I cannot take calls during meetings",
+     "p": {
+      "say": "I can’t take calls in meetings.",
+      "pose": "open",
+      "mood": "calm"
+     },
+     "label": "…or a limit about me"
+    },
+    {
+     "at": "I will call you back at lunch",
+     "ph": {
+      "show": false
+     },
+     "cl": {
+      "show": true
+     },
+     "p": {
+      "say": "I’ll call you back at lunch, every day."
+     }
+    },
+    {
+     "at": "They are about your behavior",
+     "p": {
+      "say": "",
+      "pose": "down"
+     },
+     "cl": {
+      "show": false
+     },
+     "label": "1. About your own behavior"
+    },
+    {
+     "at": "said calmly, ahead of time",
+     "label": "2. Said calmly, ahead of time"
+    },
+    {
+     "at": "They are specific",
+     "label": "3. Specific"
+    },
+    {
+     "at": "you keep them, every time",
+     "cal": {
+      "show": true
+     },
+     "label": "4. Kept, every time"
+    },
+    {
+     "at": "push harder",
+     "label": "Kept only sometimes = “push harder”"
+    }
+   ]
+  }
+ },
+ {
+  "scene": "toon",
+  "props": {
+   "set": "room",
+   "actors": {
+    "dad": {
+     "who": "dad",
+     "x": -1.7,
+     "face": 0.5
+    },
+    "m": {
+     "who": "maya",
+     "x": 1.7,
+     "face": -0.5
+    }
+   },
+   "objs": {
+    "g": {
+     "k": "gauge",
+     "x": 4.1,
+     "y": 0.5,
+     "s": 1.0,
+     "v": 0.4,
+     "show": false,
+     "t": "Loudness"
+    }
+   },
+   "beats": [
+    {
+     "at": "When you call me names",
+     "dad": {
+      "say": "When you call me names…",
+      "pose": "open"
+     },
+     "label": "Describe"
+    },
+    {
+     "at": "I feel hurt",
+     "dad": {
+      "say": "…I feel hurt and I can’t listen.",
+      "pose": "heart",
+      "mood": "sad"
+     },
+     "label": "Express"
+    },
+    {
+     "at": "From now on",
+     "dad": {
+      "say": "I’ll pause and come back in half an hour.",
+      "pose": "down",
+      "mood": "calm"
+     },
+     "label": "Assert"
+    },
+    {
+     "at": "I want to be able to hear you",
+     "dad": {
+      "say": "I want to hear you, when we’re both calm.",
+      "pose": "open"
+     },
+     "label": "Reinforce"
+    },
+    {
+     "at": "Expect it to be tested",
+     "dad": {
+      "say": ""
+     },
+     "g": {
+      "show": true
+     },
+     "m": {
+      "mood": "angry",
+      "pose": "hips"
+     },
+     "label": "Expect it to be tested"
+    },
+    {
+     "at": "gets louder before it fades",
+     "g": {
+      "v": 1
+     },
+     "m": {
+      "mood": "storm",
+      "pose": "up"
+     }
+    },
+    {
+     "at": "extinction burst",
+     "label": "The extinction burst"
+    },
+    {
+     "at": "hold steady through the burst",
+     "dad": {
+      "pose": "heart",
+      "mood": "calm"
+     },
+     "g": {
+      "v": 0.2
+     },
+     "m": {
+      "mood": "sad",
+      "pose": "down"
+     },
+     "label": "Hold steady, kindly: it fades"
+    },
+    {
+     "at": "louder works",
+     "label": "Give in at the peak = “louder works”"
+    }
+   ]
+  }
+ },
+ {
+  "scene": "toon",
+  "props": {
+   "set": "room",
+   "actors": {
+    "m": {
+     "who": "maya",
+     "x": 0.3
+    },
+    "mom": {
+     "who": "mom",
+     "x": -3.2,
+     "face": 0.6,
+     "pose": "phone",
+     "hold": "phone"
+    },
+    "dad": {
+     "who": "dad",
+     "x": 3.3,
+     "face": -0.6,
+     "pose": "type"
+    }
+   },
+   "objs": {
+    "st": {
+     "k": "star",
+     "x": 1.7, "y": 1.0,
+     "s": 0.7,
+     "show": false
+    },
+    "ho": {
+     "k": "house",
+     "x": 4.6,
+     "y": 0.2,
+     "s": 0.9,
+     "show": false
+    }
+   },
+   "beats": [
+    {
+     "at": "a calm request gets a distracted maybe",
+     "m": {
+      "say": "Can we talk?"
+     },
+     "mom": {
+      "say": "Mm… maybe later."
+     },
+     "label": "A calm request: “maybe later”"
+    },
+    {
+     "at": "a crisis gets the whole family running",
+     "m": {
+      "say": "",
+      "mood": "storm",
+      "pose": "up"
+     },
+     "mom": {
+      "say": "",
+      "x": -1.3,
+      "pose": "reach",
+      "hold": "",
+      "mood": "scared"
+     },
+     "dad": {
+      "x": 1.8,
+      "pose": "reach",
+      "mood": "scared"
+     },
+     "label": "A crisis: everyone comes running"
+    },
+    {
+     "at": "crisis is the way to be heard",
+     "label": "The lesson: crisis is how to be heard"
+    },
+    {
+     "at": "So turn it around",
+     "m": {
+      "mood": "calm",
+      "pose": "down"
+     },
+     "mom": {
+      "x": -2.4,
+      "pose": "down",
+      "mood": "calm"
+     },
+     "dad": {
+      "x": 2.6,
+      "pose": "down",
+      "mood": "calm"
+     },
+     "label": "Turn it around"
+    },
+    {
+     "at": "A feeling put into words",
+     "m": {
+      "say": "I’m upset. I need a minute.",
+      "pose": "heart"
+     },
+     "st": {
+      "show": true
+     }
+    },
+    {
+     "at": "you told me you were upset",
+     "m": {
+      "say": ""
+     },
+     "mom": {
+      "say": "You told me instead of slamming the door. Thank you.",
+      "x": -1.4,
+      "pose": "heart",
+      "mood": "love"
+     },
+     "label": "Say what you saw"
+    },
+    {
+     "at": "Warmth for skills, calm for crisis",
+     "mom": {
+      "say": ""
+     },
+     "m": {
+      "mood": "happy"
+     },
+     "label": "Warmth for skills. Calm for crisis."
+    },
+    {
+     "at": "reshape a household",
+     "ho": {
+      "show": true
+     },
+     "dad": {
+      "mood": "happy"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "scene": "toon",
+  "props": {
+   "set": "room",
+   "actors": {
+    "mom": {
+     "who": "mom",
+     "x": -3.3,
+     "face": 0.5
+    },
+    "m": {
+     "who": "maya",
+     "x": 3.3,
+     "face": -0.5
+    }
+   },
+   "objs": {
+    "l": {
+     "k": "list",
+     "x": -0.5, "y": 0.4, "s": 1.4,
+     "show": false
+    },
+    "g": {
+     "k": "gauge",
+     "x": 2.1, "y": 0.6, "s": 0.8,
+     "v": 0.7,
+     "show": false
+    },
+    "bx": {
+     "k": "box",
+     "x": 2.1, "y": 0.6, "s": 0.8,
+     "v": 1,
+     "show": false
+    },
+    "ph": {
+     "k": "phone",
+     "x": 2.1, "y": 0.6, "s": 0.8,
+     "show": false
+    },
+    "lk": {
+     "k": "lock",
+     "x": 2.1, "y": 0.6, "s": 0.8,
+     "show": false
+    },
+    "d": {
+     "k": "door",
+     "x": 0,
+     "y": 0.2,
+     "s": 1.4,
+     "v": 1,
+     "show": false
+    }
+   },
+   "beats": [
+    {
+     "at": "a crisis plan",
+     "l": {
+      "show": true
+     },
+     "label": "A written crisis plan, made in a calm week"
+    },
+    {
+     "at": "One: the warning signs",
+     "g": {
+      "show": true
+     },
+     "label": "1. The warning signs"
+    },
+    {
+     "at": "Two: what helps",
+     "g": {
+      "show": false
+     },
+     "m": {
+      "pose": "point"
+     },
+     "label": "2. What helps, what makes it worse"
+    },
+    {
+     "at": "Three: the skills",
+     "bx": {
+      "show": true
+     },
+     "m": {
+      "pose": "down"
+     },
+     "label": "3. Skills to try, and the crisis kit"
+    },
+    {
+     "at": "Four: who to call",
+     "bx": {
+      "show": false
+     },
+     "ph": {
+      "show": true
+     },
+     "label": "4. Who to call, in order"
+    },
+    {
+     "at": "five: safety at home",
+     "ph": {
+      "show": false
+     },
+     "lk": {
+      "show": true
+     },
+     "label": "5. Safety at home: lock away medications, blades"
+    },
+    {
+     "at": "ask directly",
+     "lk": {
+      "show": false
+     },
+     "l": {
+      "show": false
+     },
+     "mom": {
+      "x": -1.6,
+      "pose": "heart",
+      "say": "Are you thinking about killing yourself?"
+     },
+     "m": {
+      "x": 1.6,
+      "mood": "sad"
+     },
+     "label": "Worried about suicide? Ask directly."
+    },
+    {
+     "at": "It opens the door",
+     "mom": {
+      "say": ""
+     },
+     "d": {
+      "show": true
+     },
+     "label": "Asking does not plant the idea. It opens the door."
+    },
+    {
+     "at": "do not promise to keep it secret",
+     "label": "Take it seriously. No promises of secrecy."
+    }
+   ]
+  }
+ },
+ {
+  "scene": "toon",
+  "props": {
+   "set": "park",
+   "actors": {
+    "dad": {
+     "who": "dad",
+     "x": -1.6,
+     "face": 0.5
+    },
+    "m": {
+     "who": "maya",
+     "x": 1.6,
+     "face": -0.5,
+     "mood": "sad"
+    }
+   },
+   "objs": {
+    "sun": {
+     "k": "sun",
+     "x": 3.8,
+     "y": 1.5,
+     "s": 0.9,
+     "show": false
+    },
+    "ch": {
+     "k": "chain",
+     "x": 0,
+     "y": 1.0,
+     "s": 0.9,
+     "show": false
+    },
+    "br": {
+     "k": "bridge",
+     "x": 0,
+     "y": 1.2,
+     "s": 1.0,
+     "show": false
+    }
+   },
+   "beats": [
+    {
+     "at": "Wait until everyone is calm",
+     "sun": {
+      "show": true
+     },
+     "label": "Wait until everyone is calm"
+    },
+    {
+     "at": "without punishment",
+     "label": "No punishment. No pretending."
+    },
+    {
+     "at": "the chain analysis",
+     "ch": {
+      "show": true
+     },
+     "dad": {
+      "mood": "think"
+     },
+     "m": {
+      "mood": "think"
+     },
+     "label": "A chain analysis, together"
+    },
+    {
+     "at": "Own your part first",
+     "ch": {
+      "show": false
+     },
+     "label": "Own your part first"
+    },
+    {
+     "at": "I raised my voice",
+     "dad": {
+      "say": "I raised my voice. That made it worse.",
+      "pose": "heart",
+      "mood": "sad"
+     }
+    },
+    {
+     "at": "showing how repair is done",
+     "dad": {
+      "say": ""
+     },
+     "m": {
+      "say": "I’m sorry too.",
+      "mood": "calm",
+      "pose": "heart"
+     },
+     "br": {
+      "show": true
+     },
+     "label": "This is how repair is done"
+    },
+    {
+     "at": "let it be over",
+     "m": {
+      "say": "",
+      "mood": "happy",
+      "x": 0.9
+     },
+     "dad": {
+      "mood": "love",
+      "x": -0.9,
+      "pose": "reach"
+     },
+     "label": "Then let it be over"
+    }
+   ]
+  }
+ },
+ {
+  "scene": "toon",
+  "props": {
+   "set": "room",
+   "actors": {
+    "mom": {
+     "who": "mom",
+     "x": -0.8,
+     "mood": "tired",
+     "pose": "slump"
+    },
+    "f": {
+     "who": "friend",
+     "x": 2.2,
+     "face": -0.5,
+     "show": false
+    }
+   },
+   "objs": {
+    "ba": {
+     "k": "battery",
+     "x": -3.8,
+     "y": 0.5,
+     "s": 1.1,
+     "v": 0.1,
+     "show": false
+    },
+    "bed": {
+     "k": "bed",
+     "x": 3.0,
+     "y": -0.5,
+     "s": 1.0,
+     "show": false
+    },
+    "ap": {
+     "k": "apple",
+     "x": 3.0,
+     "y": 0.5,
+     "s": 0.9,
+     "show": false
+    },
+    "sh": {
+     "k": "shoe",
+     "x": 3.0,
+     "y": 0.5,
+     "s": 1.0,
+     "show": false
+    },
+    "pe": {
+     "k": "people",
+     "x": 3.4,
+     "y": 0.4,
+     "s": 1.1,
+     "show": false
+    }
+   },
+   "beats": [
+    {
+     "at": "high rates of depression",
+     "ba": {
+      "show": true
+     },
+     "label": "Depression, anxiety, exhaustion"
+    },
+    {
+     "at": "a marathon without water",
+     "label": "A marathon without water"
+    },
+    {
+     "at": "Sleep.",
+     "bed": {
+      "show": true
+     },
+     "ba": {
+      "v": 0.3
+     },
+     "label": "PLEASE is for you, too: sleep"
+    },
+    {
+     "at": "Eat.",
+     "bed": {
+      "show": false
+     },
+     "ap": {
+      "show": true
+     },
+     "ba": {
+      "v": 0.45
+     },
+     "mom": {
+      "pose": "down"
+     },
+     "label": "Eat"
+    },
+    {
+     "at": "Move.",
+     "ap": {
+      "show": false
+     },
+     "sh": {
+      "show": true
+     },
+     "ba": {
+      "v": 0.6
+     },
+     "label": "Move"
+    },
+    {
+     "at": "See your own friends",
+     "sh": {
+      "show": false
+     },
+     "f": {
+      "show": true,
+      "pose": "wave",
+      "mood": "happy"
+     },
+     "ba": {
+      "v": 0.75
+     },
+     "mom": {
+      "mood": "calm",
+      "face": 0.5
+     },
+     "label": "See your own friends"
+    },
+    {
+     "at": "Get your own support",
+     "f": {
+      "show": false
+     },
+     "pe": {
+      "show": true
+     },
+     "label": "Your own support: a therapist, a family program"
+    },
+    {
+     "at": "Family Connections is a free course",
+     "label": "Family Connections: free, led by trained family members"
+    },
+    {
+     "at": "Looking after yourself is not selfish",
+     "ba": {
+      "v": 1
+     },
+     "mom": {
+      "mood": "happy",
+      "pose": "heart",
+      "face": 0
+     },
+     "label": "Not selfish. It is what makes staying possible."
+    }
+   ]
+  }
+ },
+ {
+  "scene": "toon",
+  "props": {
+   "set": "park",
+   "actors": {
+    "mom": {
+     "who": "mom",
+     "x": -1.4,
+     "mood": "sad"
+    },
+    "m": {
+     "who": "maya",
+     "x": 5.6,
+     "face": -0.5,
+     "show": false
+    }
+   },
+   "objs": {
+    "cl": {
+     "k": "cloud",
+     "x": -3.7, "y": 1.1,
+     "s": 0.8,
+     "v": 1,
+     "show": false
+    },
+    "sun": {
+     "k": "sun",
+     "x": 3.6,
+     "y": 1.0,
+     "s": 1.0,
+     "show": false
+    },
+    "st": {
+     "k": "stairs",
+     "x": 3.2,
+     "y": -0.6,
+     "s": 1.4,
+     "show": false
+    },
+    "sc": {
+     "k": "scale",
+     "x": 0.2,
+     "y": 1.0,
+     "s": 0.9,
+     "v": 0.5,
+     "show": false
+    }
+   },
+   "beats": [
+    {
+     "at": "grieve the easier life",
+     "cl": {
+      "show": true
+     },
+     "mom": {
+      "pose": "heart"
+     },
+     "label": "Grieve the easier life you imagined"
+    },
+    {
+     "at": "This is how things are today",
+     "mom": {
+      "pose": "open",
+      "mood": "calm"
+     },
+     "label": "This is how things are today"
+    },
+    {
+     "at": "It is not your fault",
+     "label": "Not your fault. Not their fault."
+    },
+    {
+     "at": "the facts about tomorrow are good",
+     "cl": {
+      "show": false
+     },
+     "sun": {
+      "show": true
+     },
+     "label": "And the facts about tomorrow are good"
+    },
+    {
+     "at": "the great majority",
+     "st": {
+      "show": true,
+      "v": 1
+     },
+     "label": "Within 10 years, the great majority no longer meet the criteria"
+    },
+    {
+     "at": "change often begins within the first year",
+     "m": {
+      "show": true,
+      "x": 1.4,
+      "mood": "happy"
+     },
+     "mom": {
+      "face": 0.5,
+      "mood": "happy"
+     },
+     "label": "With treatment, change often begins in year one"
+    },
+    {
+     "at": "one of the most treatable",
+     "label": "One of the most treatable conditions in psychiatry"
+    },
+    {
+     "at": "Hold both",
+     "st": {
+      "show": false
+     },
+     "sc": {
+      "show": true
+     },
+     "mom": {
+      "mood": "love"
+     },
+     "label": "It is hard now, AND it gets better"
+    }
+   ]
+  }
+ },
+ {
+  "scene": "toon",
+  "props": {
+   "set": "room",
+   "actors": {
+    "m": {
+     "who": "maya",
+     "x": 0.2
+    },
+    "dad": {
+     "who": "dad",
+     "x": -2.8,
+     "face": 0.5,
+     "show": false
+    },
+    "mom": {
+     "who": "mom",
+     "x": 3.0,
+     "face": -0.5,
+     "show": false
+    }
+   },
+   "objs": {
+    "l": {
+     "k": "list",
+     "x": 1.7, "y": 1.0,
+     "s": 0.6,
+     "show": false
+    },
+    "tr": {
+     "k": "trophy",
+     "x": 4.6,
+     "y": 0.4,
+     "s": 0.9,
+     "show": false
+    }
+   },
+   "beats": [
+    {
+     "at": "learning a new language",
+     "dad": {
+      "show": true,
+      "mood": "think"
+     },
+     "mom": {
+      "show": true,
+      "mood": "think"
+     },
+     "label": "Your family is learning a new language"
+    },
+    {
+     "at": "They will say calm down",
+     "dad": {
+      "say": "Calm down!",
+      "mood": "scared"
+     }
+    },
+    {
+     "at": "when they mean I am scared",
+     "dad": {
+      "say": "(I am scared.)",
+      "think": true
+     },
+     "label": "“Calm down” often means “I am scared”"
+    },
+    {
+     "at": "Tell them, on a calm day",
+     "dad": {
+      "say": "",
+      "mood": "calm"
+     },
+     "m": {
+      "say": "This helps me. This doesn’t.",
+      "pose": "open"
+     },
+     "label": "Tell them what helps, on a calm day"
+    },
+    {
+     "at": "Show them your crisis plan",
+     "m": {
+      "say": ""
+     },
+     "l": {
+      "show": true
+     },
+     "label": "Show them your crisis plan"
+    },
+    {
+     "at": "notice when they try",
+     "l": {
+      "show": false
+     },
+     "m": {
+      "pose": "heart",
+      "mood": "love"
+     },
+     "mom": {
+      "mood": "love"
+     },
+     "label": "Ask with DEAR MAN. Notice when they try."
+    },
+    {
+     "at": "do not have to be perfect",
+     "dad": {
+      "mood": "happy"
+     },
+     "mom": {
+      "mood": "happy"
+     },
+     "label": "Nobody has to be perfect"
+    },
+    {
+     "at": "You are not a burden",
+     "m": {
+      "mood": "proud",
+      "pose": "hips",
+      "aura": "glow"
+     },
+     "label": "You are not a burden to be managed"
+    },
+    {
+     "at": "that takes courage",
+     "tr": {
+      "show": true
+     },
+     "m": {
+      "mood": "happy",
+      "pose": "open"
+     },
+     "label": "Learning what nobody taught you takes courage"
+    }
+   ]
+  }
+ },
+ {
+  "scene": "icons",
+  "props": {
+   "items": [
+    {
+     "k": "scale",
+     "v": 0.5,
+     "t": "DBT",
+     "s": "acceptance + change",
+     "at": "D B T treats it"
+    },
+    {
+     "who": "maya",
+     "mood": "calm",
+     "pose": "open",
+     "aura": "glow",
+     "t": "Mindfulness",
+     "s": "notice · Wise Mind",
+     "at": "Mindfulness teaches"
+    },
+    {
+     "k": "buoy",
+     "t": "Distress Tolerance",
+     "s": "survive the crisis · accept",
+     "at": "Distress tolerance gets"
+    },
+    {
+     "k": "thermo",
+     "v": "pulse",
+     "t": "Emotion Regulation",
+     "s": "name · check facts · act opposite",
+     "at": "Emotion regulation helps"
+    },
+    {
+     "k": "hands",
+     "v": "grow",
+     "t": "Interpersonal Effectiveness",
+     "s": "ask · refuse · validate",
+     "at": "Interpersonal effectiveness lets"
+    },
+    {
+     "k": "calendar",
+     "v": "grow",
+     "t": "Practice",
+     "s": "one skill, one day at a time",
+     "at": "It works by practice"
+    }
+   ]
+  }
+ },
+ {
+  "scene": "title",
+  "props": {
+   "kicker": "DBT Crash Course",
+   "title": "A Life Worth Living",
+   "subtitle": "Go gently, and keep practicing",
+   "cast": [
+    {
+     "who": "mom",
+     "x": -2.6,
+     "s": 0.66,
+     "mood": "love"
+    },
+    {
+     "who": "dad",
+     "x": -1.3,
+     "s": 0.66,
+     "mood": "happy"
+    },
+    {
+     "who": "maya",
+     "x": 0,
+     "s": 0.7,
+     "mood": "happy",
+     "pose": "wave",
+     "aura": "glow"
+    },
+    {
+     "who": "partner",
+     "x": 1.3,
+     "s": 0.66,
+     "mood": "love"
+    },
+    {
+     "who": "therapist",
+     "x": 2.6,
+     "s": 0.66,
+     "mood": "happy"
+    }
+   ]
+  }
+ }
+]

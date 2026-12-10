@@ -2,18 +2,28 @@ import * as THREE from 'three';
 import React, {useMemo} from 'react';
 import {interpolate, useCurrentFrame, useVideoConfig} from 'remotion';
 import {activeIndex, Card, Figure, Item, PAL, Stage, Text3, tube, useAt, usePop, useReveals, useSeg} from './kit';
+import {Icons, Toon, Toonie} from './toon';
+import {Obj} from './objs';
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const useT = () => { const f = useCurrentFrame(); const {fps} = useVideoConfig(); return {f, fps, t: f / fps}; };
 
 const Title: React.FC = () => {
-	const {t} = useT();
+	const {seg} = useSeg();
+	const {t, f} = useT();
+	const p = seg.props;
+	const o = (a: number) => interpolate(f, [a, a + 16], [0, 1], clamp);
 	return (
 		<Stage>
 			<group position={[0, 0.3, -9]} scale={1.5} rotation={[0.5, t * 0.25, 0.2]}>
-				<mesh rotation={[0, 0, 0]}><torusGeometry args={[2.3, 0.16, 20, 120]} /><meshStandardMaterial color="#2bb3a3" roughness={0.35} metalness={0.2} /></mesh>
-				<mesh rotation={[Math.PI / 2, 0, 0]} position={[2.3, 0, 0]}><torusGeometry args={[2.3, 0.16, 20, 120]} /><meshStandardMaterial color="#ef6f6c" roughness={0.35} metalness={0.2} /></mesh>
+				<mesh><torusGeometry args={[2.3, 0.16, 20, 120]} /><meshStandardMaterial color="#1f9d8f" roughness={0.35} metalness={0.2} /></mesh>
+				<mesh rotation={[Math.PI / 2, 0, 0]} position={[2.3, 0, 0]}><torusGeometry args={[2.3, 0.16, 20, 120]} /><meshStandardMaterial color="#e2574f" roughness={0.35} metalness={0.2} /></mesh>
 			</group>
+			{(p.cast ?? []).map((c: any, i: number) => <Toonie key={i} who={c.who} x={c.x} z={c.z ?? 0.5} s={c.s ?? 0.8} mood={c.mood} pose={c.pose} aura={c.aura} face={c.face} />)}
+			{p.k ? <group position={[p.kx ?? 0, p.ky ?? -1.25, 0.5]} scale={(p.ks ?? 1) * interpolate(f, [20, 34], [0, 1], clamp)}><Obj k={p.k} t={t} v={p.kv ?? 1} w={p.kw ?? 0} /></group> : null}
+			<Text3 x={0} y={2.05} z={1} w={9} h={0.34} title={(p.kicker ?? '').toUpperCase()} color="#9fe3da" weight={600} opacity={o(6)} />
+			<Text3 x={0} y={1.15 + (1 - o(12)) * -0.25} z={1} w={10.4} h={1.25} title={p.title ?? ''} weight={800} opacity={o(12)} maxFs={230} />
+			<Text3 x={0} y={0.2} z={1} w={9.4} h={0.5} title={p.subtitle ?? ''} color="#dfe5ff" weight={500} opacity={o(26)} />
 		</Stage>
 	);
 };
@@ -353,5 +363,5 @@ const Breath: React.FC = () => {
 
 export const SCENES: Record<string, React.FC> = {
 	title: Title, people: People, list: List, acronym: Acronym, curve: Curve, balance: Balance, venn: Venn,
-	brain: Brain, pillars: Pillars, bars: Bars, path: Path, dialogue: Dialogue, breath: Breath,
+	brain: Brain, pillars: Pillars, bars: Bars, path: Path, dialogue: Dialogue, breath: Breath, toon: Toon, icons: Icons,
 };

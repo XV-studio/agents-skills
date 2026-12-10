@@ -1,0 +1,189 @@
+{ "id": "ep6", "number": 6, "title": "Interpersonal Effectiveness", "segments": [
+  { "scene": "title", "text": "Episode six: interpersonal effectiveness. Emotions are hardest around other people. In this episode you will learn how to ask for what you need, how to say no, and how to keep both the relationship and your self-respect.",
+    "props": { "kicker": "DBT Crash Course · Episode 6 of 7", "title": "Interpersonal Effectiveness", "subtitle": "Asking, saying no, validating, and keeping your self-respect",
+      "cast": [ { "who": "maya", "x": -1.1, "s": 0.7, "mood": "happy" }, { "who": "partner", "x": 1.1, "s": 0.7, "mood": "happy", "pose": "wave" } ] } },
+
+  { "scene": "toon", "heading": "The hardest arena", "text": "For people with B P D, relationships are where the pain is sharpest. The fear of being left is so strong that it pushes toward two extremes. One is to cling, to demand, to test the other person again and again. The other is to give in on everything, to never ask and never say no, until resentment explodes. Both come from the same place: nobody taught you a middle way. Interpersonal effectiveness is that middle way. It is a set of scripts, simple enough to use when you are upset. And like every skill in this course, it is learned by practice, not by personality.",
+    "props": { "set": "room",
+      "actors": { "m": { "who": "maya", "x": -1.2, "face": 0.5 }, "p": { "who": "partner", "x": 1.8, "face": -0.5 } },
+      "objs": { "br": { "k": "bridge", "x": 0.3, "y": 1.2, "s": 1.0, "show": false }, "l": { "k": "list", "x": -3.9, "y": 0.5, "s": 1.0, "show": false } },
+      "beats": [
+        { "at": "The fear of being left", "m": { "mood": "scared" }, "label": "The fear of being left pushes to extremes" },
+        { "at": "One is to cling", "m": { "x": 0.9, "pose": "reach", "mood": "storm" }, "p": { "mood": "scared", "pose": "shrug" }, "label": "Extreme 1: cling, demand, test" },
+        { "at": "The other is to give in", "m": { "x": -2.6, "pose": "slump", "mood": "empty" }, "p": { "mood": "calm", "pose": "down" }, "label": "Extreme 2: never ask, never say no" },
+        { "at": "until resentment explodes", "m": { "mood": "angry", "pose": "up", "aura": "steam" } },
+        { "at": "a middle way", "m": { "x": -1.2, "mood": "calm", "pose": "down", "aura": "" }, "br": { "show": true }, "label": "Nobody taught you a middle way" },
+        { "at": "a set of scripts", "l": { "show": true }, "label": "Simple scripts you can use when upset" },
+        { "at": "learned by practice", "m": { "mood": "happy" }, "p": { "mood": "happy" }, "label": "Learned by practice, not personality" }
+      ] } },
+
+  { "scene": "icons", "heading": "Three things at stake", "text": "Every conversation that matters has three things at stake. The first is your objective. What do I actually want from this person, at the end of this conversation? The second is the relationship. How do I want this person to feel about me afterwards? The third is your self-respect. How do I want to feel about myself afterwards? You usually cannot have all three at full strength. So before you speak, decide which one matters most this time. If you need the landlord to fix the heating, the objective comes first. If your friend is grieving, the relationship comes first. If someone asks you to lie for them, self-respect comes first. D B T has one skill for each.",
+    "props": { "items": [
+        { "k": "target", "t": "The objective", "s": "what do I want? → DEAR MAN", "at": "The first is your objective" },
+        { "k": "heart", "v": "pulse", "t": "The relationship", "s": "how will they feel about me? → GIVE", "at": "The second is the relationship" },
+        { "k": "mirror", "t": "Self-respect", "s": "how will I feel about myself? → FAST", "at": "The third is your self-respect" } ] } },
+
+  { "scene": "icons", "heading": "What gets in the way", "text": "Why is it so hard to ask? Five things get in the way. One: you simply never learned how. Two: worry thoughts. They will say no. I do not deserve it. They will leave me if I ask. Three: emotions that are too strong, so the skill falls apart. Four: you cannot decide what you really want. And five: the other person truly has more power, or will not give it. That last one matters. Skills raise your chances. They do not guarantee the result. If you asked skillfully and the answer was still no, you did not fail.",
+    "props": { "items": [
+        { "k": "book", "t": "1. Never learned how", "at": "One: you simply" },
+        { "k": "cloud", "v": 1, "t": "2. Worry thoughts", "s": "“They will leave me if I ask”", "at": "Two: worry thoughts" },
+        { "k": "thermo", "v": "pulse", "t": "3. Emotions too strong", "at": "Three: emotions" },
+        { "k": "fork", "t": "4. Not sure what I want", "at": "Four: you cannot decide" },
+        { "k": "wall", "t": "5. The other person won’t", "s": "skills raise the odds, not guarantee", "at": "five: the other person" } ] } },
+
+  { "scene": "toon", "heading": "DEAR MAN: what to say", "text": "The skill for getting your objective is called dear man. The first four letters are what you say. D: describe. Describe the situation, using facts only. No judgments, no always and never. E: express. Say how you feel about it, using I statements. Do not assume the other person already knows. A: assert. Ask clearly for what you want, or say no clearly. People cannot read your mind, and hints do not count. R: reinforce. Explain what is in it for them. Tell the person, ahead of time, the good that will come if they agree.",
+    "props": { "set": "room",
+      "actors": { "m": { "who": "maya", "x": -1.6, "face": 0.5 }, "p": { "who": "partner", "x": 1.8, "face": -0.5 } },
+      "objs": { "eye": { "k": "eye", "x": -4.0, "y": 0.7, "s": 1.0, "show": false }, "h": { "k": "heart", "x": -4.0, "y": 0.6, "s": 0.9, "show": false }, "tg": { "k": "target", "x": -4.0, "y": 0.6, "s": 1.0, "show": false }, "st": { "k": "star", "x": -4.0, "y": 0.6, "s": 1.0, "show": false } },
+      "beats": [
+        { "at": "called dear man", "label": "DEAR MAN: getting your objective" },
+        { "at": "D: describe", "eye": { "show": true }, "m": { "pose": "open" }, "label": "D · Describe: facts only" },
+        { "at": "E: express", "eye": { "show": false }, "h": { "show": true }, "m": { "pose": "heart" }, "label": "E · Express: “I feel…”" },
+        { "at": "A: assert", "h": { "show": false }, "tg": { "show": true }, "m": { "pose": "point" }, "label": "A · Assert: ask clearly, or say no" },
+        { "at": "hints do not count", "p": { "aura": "q" }, "label": "People cannot read your mind" },
+        { "at": "R: reinforce", "tg": { "show": false }, "st": { "show": true }, "p": { "aura": "", "mood": "happy" }, "m": { "pose": "open", "mood": "happy" }, "label": "R · Reinforce: what’s in it for them" }
+      ] } },
+
+  { "scene": "toon", "heading": "DEAR MAN: how to say it", "text": "The last three letters are how you say it. M: stay mindful. Keep your attention on your goal. If the other person changes the subject or attacks, do not follow. Calmly repeat your request, like a broken record. A: appear confident. Stand straight, make eye contact, and use a steady voice, even if you are shaking inside. No whispering, and no apologizing for asking. N: negotiate. Be willing to give to get. Offer alternatives, or turn the problem over: what do you think we could do? The aim is a solution, not a victory.",
+    "props": { "set": "room",
+      "actors": { "m": { "who": "maya", "x": -1.6, "face": 0.5 }, "p": { "who": "partner", "x": 1.8, "face": -0.5 } },
+      "objs": { "tg": { "k": "target", "x": -4.0, "y": 0.6, "s": 1.0, "show": false }, "ha": { "k": "hands", "x": 0.1, "y": 1.0, "s": 0.9, "show": false } },
+      "beats": [
+        { "at": "M: stay mindful", "tg": { "show": true }, "label": "M · Mindful: stay on your goal" },
+        { "at": "changes the subject or attacks", "p": { "say": "And what about last week?!", "mood": "angry", "pose": "point" } },
+        { "at": "like a broken record", "p": { "say": "" }, "m": { "say": "I hear you. And I am asking for…", "pose": "open" }, "label": "Broken record: calmly repeat" },
+        { "at": "A: appear confident", "tg": { "show": false }, "m": { "say": "", "pose": "hips", "mood": "proud", "s": 1.08 }, "p": { "mood": "calm", "pose": "down" }, "label": "A · Appear confident" },
+        { "at": "N: negotiate", "m": { "pose": "open", "mood": "calm", "s": 1 }, "ha": { "show": true }, "label": "N · Negotiate: give to get" },
+        { "at": "what do you think we could do", "m": { "say": "What do you think we could do?" }, "p": { "mood": "think" } },
+        { "at": "a solution, not a victory", "m": { "say": "", "mood": "happy" }, "p": { "mood": "happy" }, "label": "A solution, not a victory" }
+      ] } },
+
+  { "scene": "toon", "heading": "DEAR MAN in action", "text": "Listen to how it sounds. Maya wants her partner to tell her when he will be late. She says: When you come home two hours late and do not text, that is the describe. I get scared, and my mind tells me you are leaving. That is express. I would like you to send one message when you know you will be late. That is assert. It would help me stay calm, and our evenings would be much better. That is reinforce. He says: you are always checking on me. She stays mindful and does not take the bait. I hear you. And I am asking for one text. Then she negotiates. Would it be easier if I only asked on work days? No shouting, no thirty messages. One clear request.",
+    "props": { "set": "night",
+      "actors": { "m": { "who": "maya", "x": -1.7, "face": 0.5 }, "p": { "who": "partner", "x": 1.8, "face": -0.5 } },
+      "objs": { "ph": { "k": "phone", "x": 4.1, "y": 0.4, "s": 1.0, "n": 1, "show": false } },
+      "beats": [
+        { "at": "When you come home two hours late", "m": { "say": "When you come home late and don’t text…", "pose": "open" }, "label": "Describe" },
+        { "at": "I get scared", "m": { "say": "…I get scared you are leaving.", "pose": "heart", "mood": "sad" }, "label": "Express" },
+        { "at": "I would like you to send", "m": { "say": "Please send one message when you’ll be late.", "pose": "point", "mood": "calm" }, "ph": { "show": true }, "label": "Assert" },
+        { "at": "It would help me stay calm", "m": { "say": "Our evenings would be much better.", "pose": "open", "mood": "happy" }, "label": "Reinforce" },
+        { "at": "you are always checking on me", "m": { "say": "" }, "p": { "say": "You’re always checking on me!", "mood": "angry", "pose": "hips" } },
+        { "at": "I hear you", "p": { "say": "" }, "m": { "say": "I hear you. And I’m asking for one text.", "mood": "calm" }, "label": "Mindful" },
+        { "at": "Would it be easier", "m": { "say": "Would work days only be easier?" }, "p": { "mood": "think", "pose": "down" }, "label": "Negotiate" },
+        { "at": "One clear request", "m": { "say": "", "mood": "happy" }, "p": { "mood": "happy", "pose": "phone", "hold": "phone" }, "label": "No shouting. One clear request." }
+      ] } },
+
+  { "scene": "toon", "heading": "GIVE: keep the relationship", "text": "When the relationship matters most, add the give skill. G: be gentle. No attacks, no threats, no judging, no eye rolling. You can be firm and still be kind. I: act interested. Listen. Do not interrupt, and do not plan your reply while the other person is still talking. V: validate. Show that you understand their feelings and their side, out loud. I can see you are exhausted after work. And E: use an easy manner. A little humor, a soft tone, a smile. People give more to someone who is pleasant to deal with. Give is not about giving in. It is about how you treat the person while you ask.",
+    "props": { "set": "room",
+      "actors": { "m": { "who": "maya", "x": -1.6, "face": 0.5 }, "p": { "who": "partner", "x": 1.8, "face": -0.5, "mood": "tired" } },
+      "objs": { "fe": { "k": "feather", "x": -4.0, "y": 0.6, "s": 1.0, "show": false }, "ear": { "k": "ear", "x": -4.0, "y": 0.6, "s": 1.0, "show": false }, "h": { "k": "heart", "x": -4.0, "y": 0.6, "s": 0.9, "show": false }, "sun": { "k": "sun", "x": -4.0, "y": 0.8, "s": 0.9, "show": false } },
+      "beats": [
+        { "at": "G: be gentle", "fe": { "show": true }, "m": { "pose": "open" }, "label": "G · Gentle: no attacks, threats or judging" },
+        { "at": "I: act interested", "fe": { "show": false }, "ear": { "show": true }, "p": { "say": "Work was awful today…" }, "m": { "pose": "down", "mood": "think" }, "label": "I · Interested: really listen" },
+        { "at": "V: validate", "ear": { "show": false }, "h": { "show": true }, "label": "V · Validate" },
+        { "at": "I can see you are exhausted", "p": { "say": "", "mood": "sad" }, "m": { "say": "I can see you’re exhausted after work.", "pose": "heart", "mood": "love" } },
+        { "at": "E: use an easy manner", "h": { "show": false }, "sun": { "show": true }, "m": { "say": "", "mood": "happy", "pose": "open" }, "p": { "mood": "happy" }, "label": "E · Easy manner: humor, soft tone, a smile" },
+        { "at": "Give is not about giving in", "label": "GIVE is not giving in" }
+      ] } },
+
+  { "scene": "toon", "heading": "FAST: keep your self-respect", "text": "And when your self-respect is at stake, use fast. F: be fair, to the other person and to yourself. Your needs count exactly as much as theirs. A: no apologies. Do not apologize for having an opinion, for asking, for disagreeing, or for being alive. Apologize when you have actually done something wrong. S: stick to your values. Do not sell out what matters to you in order to be liked or to keep the peace. T: be truthful. Do not lie, do not exaggerate, and do not act helpless when you are not. Many people with B P D keep relationships by abandoning themselves. Fast is how you stay in a relationship and stay yourself.",
+    "props": { "set": "room",
+      "actors": { "m": { "who": "maya", "x": -0.6 } },
+      "objs": { "sc": { "k": "scale", "x": 2.9, "y": 0.5, "s": 1.1, "v": 0.5, "show": false }, "co": { "k": "compass", "x": 2.9, "y": 0.6, "s": 1.1, "show": false }, "ch": { "k": "check", "x": 2.9, "y": 0.6, "s": 1.1, "show": false }, "mi": { "k": "mirror", "x": 2.9, "y": 0.5, "s": 1.2, "show": false } },
+      "beats": [
+        { "at": "F: be fair", "sc": { "show": true }, "label": "F · Fair: to them and to yourself" },
+        { "at": "A: no apologies", "sc": { "show": false }, "m": { "say": "Sorry, sorry, sorry…", "mood": "ashamed", "pose": "cover" }, "label": "A · no (unneeded) Apologies" },
+        { "at": "Apologize when you have actually", "m": { "say": "", "mood": "calm", "pose": "down" }, "label": "Apologize only for real wrongs" },
+        { "at": "S: stick to your values", "co": { "show": true }, "m": { "pose": "hips", "mood": "proud" }, "label": "S · Stick to your values" },
+        { "at": "T: be truthful", "co": { "show": false }, "ch": { "show": true }, "m": { "pose": "open", "mood": "calm" }, "label": "T · Truthful: no lies, no acting helpless" },
+        { "at": "abandoning themselves", "ch": { "show": false }, "m": { "mood": "empty", "pose": "slump" }, "label": "Keeping others by abandoning yourself…" },
+        { "at": "stay yourself", "mi": { "show": true }, "m": { "mood": "happy", "pose": "heart", "aura": "glow" }, "label": "Stay in the relationship AND stay yourself" }
+      ] } },
+
+  { "scene": "toon", "heading": "How strongly to ask, or say no", "text": "How hard should you push? It is not all or nothing. Think of a dial from one to ten. At one, you do not ask at all, or you give in without a word. At ten, you insist and refuse to take no for an answer. Where you set the dial depends on a few questions. Is this person able to give me what I want? Is my request reasonable, and do I have a right to it? Is this the right moment? Is it more important than the relationship? Do I give as much as I take with this person? The more yes answers, the more firmly you can ask. The same questions tell you how firmly to say no.",
+    "props": { "set": "room",
+      "actors": { "m": { "who": "maya", "x": -2.4, "mood": "think" } },
+      "objs": { "g": { "k": "gauge", "x": 1.4, "y": 0.5, "s": 1.9, "v": 0.5, "show": false } },
+      "beats": [
+        { "at": "a dial from one to ten", "g": { "show": true }, "label": "A dial from 1 to 10" },
+        { "at": "At one, you do not ask", "g": { "v": 0.05 }, "m": { "pose": "slump", "mood": "empty" }, "label": "1: don’t ask, give in" },
+        { "at": "At ten, you insist", "g": { "v": 1 }, "m": { "pose": "hips", "mood": "angry" }, "label": "10: insist, refuse a no" },
+        { "at": "Is this person able", "g": { "v": 0.3 }, "m": { "pose": "down", "mood": "think" }, "label": "Can they give it?" },
+        { "at": "Is my request reasonable", "g": { "v": 0.45 }, "label": "Is it reasonable? Do I have a right to it?" },
+        { "at": "Is this the right moment", "g": { "v": 0.55 }, "label": "Is this the right moment?" },
+        { "at": "Is it more important than", "g": { "v": 0.65 }, "label": "More important than the relationship?" },
+        { "at": "Do I give as much", "g": { "v": 0.75 }, "label": "Do I give as much as I take?" },
+        { "at": "The more yes answers", "g": { "v": 0.85 }, "m": { "mood": "calm", "pose": "open" }, "label": "More yes answers → ask more firmly" }
+      ] } },
+
+  { "scene": "icons", "heading": "Validation", "text": "The most powerful relationship skill of all is validation. To validate is to show another person that their feelings make sense. It is not agreeing. It is not saying they are right. It is saying: I can see why you feel that way. There are levels. Pay attention, and put the phone down. Reflect back what you heard, without adding your opinion. Read what is not being said: you seem sad today. Understand it in the light of their history: given what happened before, of course this scares you. Acknowledge what is valid right now: anyone would be upset by that. And finally, be genuine. Treat the person as an equal, not as fragile or sick.",
+    "props": { "items": [
+        { "k": "eye", "t": "1. Pay attention", "at": "Pay attention" },
+        { "k": "mirror", "t": "2. Reflect back", "at": "Reflect back" },
+        { "k": "lens", "t": "3. Read the unsaid", "s": "“You seem sad today”", "at": "Read what is not" },
+        { "k": "book", "t": "4. Their history", "s": "“Given what happened before…”", "at": "Understand it in the light" },
+        { "k": "check", "t": "5. Valid right now", "s": "“Anyone would be upset”", "at": "Acknowledge what is valid" },
+        { "k": "hands", "t": "6. Be genuine", "s": "an equal, not fragile", "at": "be genuine" } ] } },
+
+  { "scene": "toon", "heading": "Hear the difference", "text": "Hear the difference. Maya says: nobody at work likes me. The invalidating answer: that is ridiculous, of course they do. It is meant kindly. But what she hears is, your feelings are wrong. The validating answer: that sounds really lonely. What happened today? Now she can talk, and the emotion starts to settle. And you can validate yourself, too. Instead of, I should not feel this, try: it makes sense that I feel this, given my day. Validation does not make an emotion bigger. Being ignored does.",
+    "props": { "set": "room",
+      "actors": { "m": { "who": "maya", "x": -1.6, "face": 0.5, "mood": "sad" }, "f": { "who": "friend", "x": 1.8, "face": -0.5 } },
+      "objs": { "x": { "k": "cross", "x": 4.1, "y": 0.6, "s": 0.9, "show": false }, "ok": { "k": "check", "x": 4.1, "y": 0.6, "s": 0.9, "show": false }, "g": { "k": "gauge", "x": -4.1, "y": 0.5, "s": 1.0, "v": 0.6, "show": false } },
+      "beats": [
+        { "at": "nobody at work likes me", "g": { "show": true }, "m": { "say": "Nobody at work likes me." } },
+        { "at": "that is ridiculous", "m": { "say": "" }, "f": { "say": "That’s ridiculous, of course they do!", "pose": "shrug" }, "x": { "show": true }, "label": "Invalidating (and meant kindly)" },
+        { "at": "your feelings are wrong", "g": { "v": 0.9 }, "m": { "mood": "ashamed", "pose": "cover" }, "label": "She hears: “your feelings are wrong”" },
+        { "at": "that sounds really lonely", "x": { "show": false }, "ok": { "show": true }, "f": { "say": "That sounds really lonely. What happened?", "pose": "heart", "mood": "love" }, "m": { "mood": "sad", "pose": "down" }, "label": "Validating" },
+        { "at": "the emotion starts to settle", "f": { "say": "" }, "g": { "v": 0.3 }, "m": { "mood": "calm" } },
+        { "at": "validate yourself", "f": { "show": false }, "ok": { "show": false }, "m": { "face": 0, "x": -0.6, "pose": "heart" }, "label": "Validate yourself, too" },
+        { "at": "it makes sense that I feel this", "m": { "say": "It makes sense that I feel this.", "think": true } },
+        { "at": "Being ignored does", "m": { "say": "", "mood": "happy" }, "label": "Validation doesn’t grow emotions. Being ignored does." }
+      ] } },
+
+  { "scene": "toon", "heading": "Walking the middle path", "text": "Relationships are full of opposites, and D B T asks you to walk the middle path. I can want closeness, and also need time alone. You can be doing your best, and I can still need you to do better. A parent can be loving and also set firm limits. I can be furious with someone, and love them. When a conversation gets stuck, look for what is being left out, and ask: what is the grain of truth in the other person's position? Two things that seem opposite can both be true. Finding the both and, instead of the either or, ends more arguments than winning ever did.",
+    "props": { "set": "park",
+      "actors": { "m": { "who": "maya", "x": -1.6, "face": 0.5 }, "mom": { "who": "mom", "x": 1.8, "face": -0.5 } },
+      "objs": { "sc": { "k": "scale", "x": 0.1, "y": 1.0, "s": 0.95, "v": 0.5, "show": false }, "br": { "k": "bridge", "x": 0.1, "y": 1.2, "s": 1.0, "show": false } },
+      "beats": [
+        { "at": "walk the middle path", "sc": { "show": true }, "label": "Walking the middle path" },
+        { "at": "I can want closeness", "m": { "say": "I want closeness AND time alone." } },
+        { "at": "You can be doing your best", "m": { "say": "You’re doing your best AND I need more." } },
+        { "at": "A parent can be loving", "m": { "say": "" }, "mom": { "say": "I love you AND this is my limit.", "pose": "heart" } },
+        { "at": "I can be furious", "mom": { "say": "" }, "m": { "say": "I’m furious AND I love you.", "mood": "angry", "pose": "heart" } },
+        { "at": "what is the grain of truth", "m": { "say": "", "mood": "think", "pose": "down" }, "mom": { "mood": "think" }, "label": "What is the grain of truth on their side?" },
+        { "at": "can both be true", "sc": { "show": false }, "br": { "show": true }, "m": { "mood": "happy", "x": -0.9 }, "mom": { "mood": "love", "x": 1.0 }, "label": "BOTH–AND instead of EITHER–OR" }
+      ] } },
+
+  { "scene": "toon", "heading": "Ending and building relationships", "text": "Two more things. First, not every relationship should be kept. If a relationship is destructive, if it damages your safety, your health, or your self-respect, the skillful move may be to end it. Decide that in wise mind, never in emotion mind. Plan it with cope ahead, and use dear man and fast to say it. If there is violence, make a safety plan and get help first. Second, loneliness is a real vulnerability, so building new connections is a skill too. Go where the same people meet regularly. A class, a group, a volunteer shift. Familiarity grows into friendship. Ask questions and listen. And take small risks, one conversation at a time.",
+    "props": { "set": "park",
+      "actors": { "m": { "who": "maya", "x": -0.6 }, "o": { "who": "other", "x": -3.2, "face": 0.6, "mood": "angry", "pose": "point", "show": false }, "f": { "who": "friend", "x": 2.4, "face": -0.6, "show": false }, "w": { "who": "waiter", "x": 3.9, "face": -0.6, "show": false } },
+      "objs": { "d": { "k": "door", "x": 3.4, "y": -0.1, "s": 1.2, "v": 1, "show": false }, "sh": { "k": "shield", "x": 3.2, "y": 0.6, "s": 1.0, "show": false }, "cal": { "k": "calendar", "x": -3.8, "y": 0.6, "s": 1.0, "show": false } },
+      "beats": [
+        { "at": "not every relationship should be kept", "o": { "show": true }, "m": { "mood": "scared", "pose": "hug" }, "label": "Not every relationship should be kept" },
+        { "at": "the skillful move may be to end it", "d": { "show": true }, "m": { "mood": "sad", "pose": "down", "face": 0.5 }, "label": "Destructive? It may be skillful to end it." },
+        { "at": "Decide that in wise mind", "m": { "mood": "calm", "pose": "heart", "aura": "glow" }, "label": "Decide in Wise Mind, never in emotion mind" },
+        { "at": "If there is violence", "d": { "show": false }, "sh": { "show": true }, "m": { "aura": "" }, "label": "Violence? Safety plan and help first." },
+        { "at": "loneliness is a real vulnerability", "o": { "show": false }, "sh": { "show": false }, "m": { "mood": "empty", "pose": "slump", "face": 0 }, "label": "Loneliness is a real vulnerability" },
+        { "at": "Go where the same people meet", "cal": { "show": true }, "f": { "show": true }, "w": { "show": true }, "m": { "mood": "calm", "pose": "down", "face": 0.5 }, "label": "Go where the same people meet regularly" },
+        { "at": "Ask questions and listen", "m": { "x": 0.6, "say": "How did you start here?", "pose": "open" }, "f": { "mood": "happy" }, "label": "Ask questions. Listen." },
+        { "at": "take small risks", "m": { "say": "", "mood": "happy" }, "f": { "pose": "wave" }, "label": "Small risks, one conversation at a time" }
+      ] } },
+
+  { "scene": "toon", "heading": "For families", "text": "For families, three things. When your loved one asks for something calmly, with skill, respond to it, even if the answer is partly no. If only shouting gets a response, shouting is what you are teaching. Second, use these skills yourself. A describe, express, assert, reinforce from a parent lands far better than a lecture. And third, validate first, then solve. Most arguments in families with B P D are two people each waiting to be understood. Somebody has to go first. In the last episode, we will practice exactly that.",
+    "props": { "set": "room",
+      "actors": { "m": { "who": "maya", "x": -1.6, "face": 0.5 }, "dad": { "who": "dad", "x": 1.8, "face": -0.5, "pose": "phone", "hold": "phone" } },
+      "objs": { "st": { "k": "star", "x": 0.1, "y": 1.0, "s": 0.8, "show": false }, "h": { "k": "heart", "x": 0.1, "y": 1.0, "s": 0.8, "show": false } },
+      "beats": [
+        { "at": "asks for something calmly", "m": { "say": "Dad, can we talk tonight?", "pose": "open" }, "label": "A calm, skillful ask…" },
+        { "at": "respond to it", "dad": { "pose": "open", "hold": "", "say": "Yes. After dinner?", "mood": "happy" }, "st": { "show": true }, "label": "…gets a real response" },
+        { "at": "If only shouting gets a response", "m": { "say": "" }, "dad": { "say": "" }, "st": { "show": false }, "label": "If only shouting works, shouting is what you teach" },
+        { "at": "use these skills yourself", "dad": { "say": "When…, I feel…, I’d like…", "pose": "heart" }, "label": "Parents: DEAR beats a lecture" },
+        { "at": "validate first, then solve", "dad": { "say": "" }, "h": { "show": true }, "label": "Validate first. Then solve." },
+        { "at": "each waiting to be understood", "m": { "mood": "sad", "pose": "cross" }, "dad": { "mood": "sad", "pose": "cross" }, "label": "Two people, each waiting to be understood" },
+        { "at": "Somebody has to go first", "dad": { "pose": "reach", "mood": "love", "x": 1.0 }, "m": { "pose": "down", "mood": "calm", "x": -0.9 }, "label": "Somebody has to go first" }
+      ] } },
+
+  { "scene": "title", "text": "That is interpersonal effectiveness. Dear man for what you want. Give for the relationship. Fast for your self-respect. And validation, underneath all of them. In the final episode, we turn to the people standing beside the person with B P D. Skills for families.",
+    "props": { "kicker": "Next · Episode 7", "title": "For Families and Loved Ones", "subtitle": "Validation, limits, crisis plans and looking after yourself",
+      "cast": [ { "who": "mom", "x": -1.7, "s": 0.7, "mood": "love" }, { "who": "maya", "x": 0, "s": 0.7, "mood": "happy" }, { "who": "dad", "x": 1.7, "s": 0.7, "mood": "love" } ] } }
+] }
